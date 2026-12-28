@@ -1,0 +1,53 @@
+== Changelog: older versions ==
+
+= 1.3.1 - 2026-12-27 =
+* New: preview and convert selected Yoast SEO, AIOSEO, Rank Math and Ultimate Blocks table of contents blocks, in batches with revisions and protected exact-content undo.
+* New: list item spacing, line height, border width and radius, title background and alignment, bullet color and background gradients.
+* New: visible editable Show and Hide text, plus separate Show more and Show less text.
+* New: measure jump offset from a chosen element and optionally add Back to contents after divider blocks.
+* New: edit heading anchors in the table of contents block and use wide or full alignment.
+* New: an off-by-default compatibility setting can include Ultimate Blocks Content Toggle panel titles in the table of contents.
+
+= 1.3.0 - 2026-12-26 =
+* Fixed: a sticky widget that is the last one in its sidebar now stays in view on themes that wrap sidebar widgets in a short box, such as GeneratePress.
+* Fixed: sticky lists now also stick where the theme's widget styles or a box that hides its overflow stopped them, such as Enfold.
+* Fixed: a theme's fixed or stuck header, such as Flatsome's, no longer covers the top of a sticky list. The list now sticks below it.
+* Fixed: on a network, deactivating and uninstalling now clear the waiting migration batch on every site.
+* Fixed: undoing a migration no longer skips a post that has a custom field with an empty name.
+* Migrating from Easy Table of Contents or LuckyWP now copies choices saved on single posts, without replacing choices made here.
+* Added anchor formats that keep heading links made with those plugins working.
+* With another plugin's link format, headings that have their own id also keep the old inner link.
+* The [lwptoc] depth attribute now works, and migrating copies the LuckyWP heading processing choice of each post.
+* Migrating now also copies content types, colors and text sizes.
+* Old shortcodes now follow their attributes, and [no-toc], [no-ez-toc], [ez-toc-widget-sticky] and the ez-toc-exclude-headings class work.
+* Rank Math now recognizes the table of contents.
+* Fixed: themes that build excerpts from the post text no longer show the shortcode in blog lists.
+* Fixed: a placement or other choice made on a post now applies even when it equals the site setting.
+* Fixed: undoing a migration keeps choices copied from other plugins.
+* Fixed: full page address links now also cover the Pro card, section and panel links.
+* Fixed: with another plugin's link format, links from lists of other posts, combined pages and widgets reach headings that have quotes or dashes.
+* Fixed: [no-toc] and [no-ez-toc] in a listed post no longer stop the list of that post from linking to its headings.
+* Fixed: migration no longer saves an empty list of content types when the old plugin's types are not public.
+* Fixed: hiding and renaming headings in the block now work when an anchor prefix is set.
+* Fixed: hiding and renaming headings in the block now work with another plugin's link format when the heading has quotes or dashes.
+* Fixed: skipped heading text now matches headings with curly quotes or long dashes.
+
+= 1.2.4 - 2026-12-26 =
+* Fixed: optional click counting now counts clicks from visitors who entered a post password.
+
+= 1.2.3 - 2026-12-25 =
+* Fixed: click counting now checks that an anchor belongs to a heading in the post before it stores anything.
+* Click counting keeps one temporary rate limit record per post.
+
+= 1.2.2 - 2026-12-24 =
+* Follow dark mode now works with Jiggly Dark Mode.
+* Fixed: the Back to contents link no longer sits under the Jiggly Dark Mode floating toggle.
+* Importing a settings file no longer changes the delete data on uninstall option.
+
+= 1.2.1 - 2026-12-22 =
+* Limited setup and review prompts to this plugin's settings and made setup dismissal persistent.
+* Added nonce protection to optional public click counting and tightened request validation.
+* Fixed the setup again link, the setup state on Plugin Overview and click counting for logged in users.
+* Fixed empty links for headings with some non-English letters.
+* Fixed settings migration from Easy Table of Contents, and delete data now removes temporary caches.
+* Anchor ids now keep Hindi, Thai and Bengali vowel marks.

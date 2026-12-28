@@ -1,0 +1,2569 @@
+# Copyright (C) 2026 Jiggly Software
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Jiggly Table of Contents 1.3.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/jiggly-table-of-contents\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-27T12:00:00-06:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: jiggly-table-of-contents\n"
+
+#. Plugin Name of the plugin
+#: jiggly-table-of-contents.php
+msgid "Jiggly Table of Contents"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: jiggly-table-of-contents.php
+msgid "https://jigglysoftware.com/"
+msgstr ""
+
+#. Description of the plugin
+#: jiggly-table-of-contents.php
+#: includes/settings-schema.php:25
+msgid "A table of contents for posts and pages with automatic placement, a block, a shortcode, and multilingual anchor IDs."
+msgstr ""
+
+#. Author of the plugin
+#: jiggly-table-of-contents.php
+msgid "Jiggly Software"
+msgstr ""
+
+#. Author URI of the plugin
+#: jiggly-table-of-contents.php
+msgid "https://jigglysoftware.com"
+msgstr ""
+
+#: includes/class-jiggly-toc-block.php:65
+#: includes/class-jiggly-toc-frontend.php:2253
+#: includes/class-jiggly-toc-renderer.php:103
+msgid "Contents"
+msgstr ""
+
+#: includes/class-jiggly-toc-block.php:94
+msgid "Add a heading to see your table of contents here."
+msgstr ""
+
+#. translators: %d: minimum number of headings required on the published post.
+#: includes/class-jiggly-toc-block.php:97
+#, php-format
+msgid "Visitors will not see this until the post has %d headings."
+msgstr ""
+
+#: includes/class-jiggly-toc-classic.php:54
+#: includes/class-jiggly-toc-preview.php:128
+#: includes/class-jiggly-toc-widget.php:21
+#: includes/class-jiggly-toc-wizard.php:593
+#: includes/settings-schema.php:16
+#: includes/settings-schema.php:1046
+msgid "Table of Contents"
+msgstr ""
+
+#: includes/class-jiggly-toc-click-tracking.php:79
+msgid "Method not allowed."
+msgstr ""
+
+#: includes/class-jiggly-toc-click-tracking.php:84
+#: includes/class-jiggly-toc-preview.php:225
+msgid "Security check failed."
+msgstr ""
+
+#: includes/class-jiggly-toc-click-tracking.php:92
+msgid "Request rejected."
+msgstr ""
+
+#: includes/class-jiggly-toc-click-tracking.php:365
+msgid "No link clicks have been counted."
+msgstr ""
+
+#: includes/class-jiggly-toc-click-tracking.php:367
+msgid "Post"
+msgstr ""
+
+#: includes/class-jiggly-toc-click-tracking.php:367
+msgid "Anchor"
+msgstr ""
+
+#: includes/class-jiggly-toc-click-tracking.php:367
+msgid "Clicks"
+msgstr ""
+
+#: includes/class-jiggly-toc-click-tracking.php:367
+msgid "Last day"
+msgstr ""
+
+#: includes/class-jiggly-toc-click-tracking.php:376
+msgid "Clear counts"
+msgstr ""
+
+#: includes/class-jiggly-toc-click-tracking.php:389
+msgid "You are not allowed to clear click counts."
+msgstr ""
+
+#: includes/class-jiggly-toc-click-tracking.php:393
+#: includes/class-jiggly-toc-review-prompt.php:201
+#: includes/class-jiggly-toc-transfer.php:225
+#: includes/class-jiggly-toc-transfer.php:265
+#: includes/class-jiggly-toc-wizard.php:272
+#: includes/class-jiggly-toc-wizard.php:329
+msgid "Security check failed. Please try again."
+msgstr ""
+
+#: includes/class-jiggly-toc-compact-widget.php:21
+msgid "Table of Contents (compact)"
+msgstr ""
+
+#: includes/class-jiggly-toc-compact-widget.php:23
+msgid "Use for a short, collapsed list in a narrow area. The list also shows in the content unless you hide it in Settings. Only the first of these sidebar widgets on a page shows."
+msgstr ""
+
+#: includes/class-jiggly-toc-compact-widget.php:72
+#: includes/class-jiggly-toc-metabox.php:227
+#: includes/class-jiggly-toc-widget.php:110
+#: includes/settings-schema.php:1045
+msgid "Title"
+msgstr ""
+
+#: includes/class-jiggly-toc-compact-widget.php:76
+msgid "Links before Show all"
+msgstr ""
+
+#: includes/class-jiggly-toc-compact-widget.php:78
+msgid "Enter 0 to show all links."
+msgstr ""
+
+#: includes/class-jiggly-toc-compact-widget.php:81
+#: includes/class-jiggly-toc-widget.php:123
+#: includes/class-jiggly-toc-wizard.php:554
+#: includes/easy-mode.php:141
+#: includes/settings-schema.php:1096
+msgid "Style"
+msgstr ""
+
+#: includes/class-jiggly-toc-compact-widget.php:124
+#: includes/class-jiggly-toc-widget.php:244
+#: includes/class-jiggly-toc-widget.php:271
+msgid "Use the site setting"
+msgstr ""
+
+#: includes/class-jiggly-toc-compact-widget.php:125
+#: includes/class-jiggly-toc-widget.php:245
+#: includes/easy-mode.php:149
+#: includes/settings-schema.php:1099
+msgid "Minimal"
+msgstr ""
+
+#: includes/class-jiggly-toc-compact-widget.php:126
+#: includes/class-jiggly-toc-widget.php:246
+#: includes/easy-mode.php:153
+#: includes/settings-schema.php:1100
+msgid "Card"
+msgstr ""
+
+#: includes/class-jiggly-toc-compact-widget.php:127
+#: includes/class-jiggly-toc-widget.php:247
+#: includes/easy-mode.php:157
+#: includes/settings-schema.php:1101
+msgid "Boxed"
+msgstr ""
+
+#: includes/class-jiggly-toc-compact-widget.php:128
+#: includes/class-jiggly-toc-widget.php:248
+#: includes/easy-mode.php:161
+#: includes/settings-schema.php:1102
+msgid "Dark"
+msgstr ""
+
+#: includes/class-jiggly-toc-compact-widget.php:129
+#: includes/class-jiggly-toc-widget.php:249
+#: includes/easy-mode.php:165
+#: includes/settings-schema.php:1103
+msgid "Transparent"
+msgstr ""
+
+#: includes/class-jiggly-toc-frontend.php:2261
+msgid "Show all"
+msgstr ""
+
+#: includes/class-jiggly-toc-metabox.php:134
+#: includes/easy-mode.php:17
+msgid "Table of contents"
+msgstr ""
+
+#: includes/class-jiggly-toc-metabox.php:160
+#: includes/class-jiggly-toc-metabox.php:228
+#: includes/class-jiggly-toc-metabox.php:233
+#: includes/class-jiggly-toc-metabox.php:241
+msgid "Use site default"
+msgstr ""
+
+#: includes/class-jiggly-toc-metabox.php:161
+#: includes/class-jiggly-toc-wizard.php:508
+#: includes/settings-schema.php:613
+msgid "Before the first heading"
+msgstr ""
+
+#: includes/class-jiggly-toc-metabox.php:162
+#: includes/class-jiggly-toc-wizard.php:509
+#: includes/settings-schema.php:614
+msgid "Top of the content"
+msgstr ""
+
+#: includes/class-jiggly-toc-metabox.php:163
+#: includes/settings-schema.php:615
+msgid "After the first heading"
+msgstr ""
+
+#: includes/class-jiggly-toc-metabox.php:164
+#: includes/settings-schema.php:616
+msgid "Before the second heading"
+msgstr ""
+
+#: includes/class-jiggly-toc-metabox.php:165
+#: includes/settings-schema.php:617
+msgid "After the second heading"
+msgstr ""
+
+#: includes/class-jiggly-toc-metabox.php:166
+#: includes/class-jiggly-toc-wizard.php:510
+#: includes/settings-schema.php:618
+msgid "After the first paragraph"
+msgstr ""
+
+#: includes/class-jiggly-toc-metabox.php:167
+#: includes/settings-schema.php:619
+msgid "After a number of paragraphs"
+msgstr ""
+
+#: includes/class-jiggly-toc-metabox.php:168
+#: includes/settings-schema.php:620
+msgid "After the first image"
+msgstr ""
+
+#: includes/class-jiggly-toc-metabox.php:169
+#: includes/settings-schema.php:621
+msgid "Float left before the first heading"
+msgstr ""
+
+#: includes/class-jiggly-toc-metabox.php:170
+#: includes/settings-schema.php:622
+msgid "Float right before the first heading"
+msgstr ""
+
+#: includes/class-jiggly-toc-metabox.php:171
+#: includes/class-jiggly-toc-wizard.php:511
+#: includes/settings-schema.php:623
+msgid "Bottom of the content"
+msgstr ""
+
+#: includes/class-jiggly-toc-metabox.php:172
+#: includes/easy-mode.php:134
+#: includes/settings-schema.php:624
+msgid "Block or shortcode only"
+msgstr ""
+
+#: includes/class-jiggly-toc-metabox.php:179
+msgid "Hide the table of contents on this post"
+msgstr ""
+
+#: includes/class-jiggly-toc-metabox.php:188
+#: includes/class-jiggly-toc-wizard.php:413
+#: includes/easy-mode.php:110
+#: includes/settings-schema.php:568
+msgid "Placement"
+msgstr ""
+
+#: includes/class-jiggly-toc-metabox.php:196
+msgid "Paragraph number"
+msgstr ""
+
+#: includes/class-jiggly-toc-metabox.php:200
+#: includes/settings-schema.php:695
+msgid "Image number"
+msgstr ""
+
+#: includes/class-jiggly-toc-metabox.php:204
+#: includes/class-jiggly-toc-widget.php:119
+#: includes/settings-schema.php:762
+msgid "Heading levels"
+msgstr ""
+
+#: includes/class-jiggly-toc-metabox.php:209
+msgid "Leave all unchecked to use the site setting."
+msgstr ""
+
+#: includes/class-jiggly-toc-metabox.php:212
+msgid "Skip headings with this text"
+msgstr ""
+
+#: includes/class-jiggly-toc-metabox.php:214
+msgid "One per line. A star matches any text."
+msgstr ""
+
+#: includes/class-jiggly-toc-metabox.php:219
+msgid "Add heading ids even without a table of contents"
+msgstr ""
+
+#: includes/class-jiggly-toc-metabox.php:223
+#: includes/class-jiggly-toc-widget.php:158
+#: includes/settings-schema.php:648
+msgid "Minimum headings"
+msgstr ""
+
+#: includes/class-jiggly-toc-metabox.php:231
+msgid "Initial state"
+msgstr ""
+
+#: includes/class-jiggly-toc-metabox.php:234
+msgid "Open"
+msgstr ""
+
+#: includes/class-jiggly-toc-metabox.php:235
+msgid "Closed"
+msgstr ""
+
+#: includes/class-jiggly-toc-metabox.php:239
+#: includes/class-jiggly-toc-widget.php:284
+msgid "Sticky"
+msgstr ""
+
+#: includes/class-jiggly-toc-metabox.php:242
+#: includes/class-jiggly-toc-migrate.php:707
+#: includes/class-jiggly-toc-widget.php:272
+msgid "On"
+msgstr ""
+
+#: includes/class-jiggly-toc-metabox.php:243
+#: includes/class-jiggly-toc-migrate.php:707
+#: includes/class-jiggly-toc-widget.php:273
+msgid "Off"
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate-posts.php:231
+#: includes/class-jiggly-toc-migrate.php:426
+#: includes/class-jiggly-toc-migrate.php:448
+#: includes/class-jiggly-toc-migrate.php:695
+msgid "You are not allowed to migrate these settings."
+msgstr ""
+
+#. translators: %d: number of posts handled so far.
+#: includes/class-jiggly-toc-migrate-posts.php:246
+#, php-format
+msgid "Choices saved on single posts are still being processed. Posts handled so far: %d."
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate-posts.php:249
+msgid "Process the next posts now"
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:36
+msgid "Easy Table of Contents"
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:64
+msgid "Joli Table Of Contents"
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:100
+msgid "LuckyWP Table of Contents"
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:260
+msgid "The migration source is not available."
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:264
+msgid "No saved settings were found for this migration source."
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:370
+msgid "Settings for one content type are not migrated. Only the main Joli settings are read."
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:393
+msgid "Settings migrated."
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:396
+msgid "The last migration was undone."
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:398
+msgid "Preview saved settings from another table of contents plugin before applying any changes."
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:401
+msgid "Saved settings source"
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:407
+msgid "Preview migration"
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:413
+msgid "Undo last migration"
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:454
+#: includes/class-jiggly-toc-migrate.php:555
+msgid "This migration preview has expired. Preview the settings again."
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:558
+msgid "Migration preview"
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:560
+msgid "No compatible settings were found."
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:562
+msgid "Other plugin setting"
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:562
+msgid "Your value now"
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:562
+msgid "Value after migration"
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:570
+msgid "Skipped settings:"
+msgstr ""
+
+#. translators: %d: number of posts containing a shortcode from the other plugin.
+#: includes/class-jiggly-toc-migrate.php:581
+#, php-format
+msgid "%d post contains a shortcode from the other plugin."
+msgid_plural "%d posts contain shortcodes from the other plugin."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of posts containing a shortcode or block from the other plugin.
+#: includes/class-jiggly-toc-migrate.php:584
+#, php-format
+msgid "%d post contains a shortcode or block from the other plugin."
+msgid_plural "%d posts contain a shortcode or block from the other plugin."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-jiggly-toc-migrate.php:587
+msgid "The count is capped at 100 posts."
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:589
+msgid "With Support old shortcodes on, these show this table of contents with your settings. Their attributes are followed where the same choice exists here, and a tag another active plugin owns is left to that plugin."
+msgstr ""
+
+#. translators: %d: number of posts carrying choices from the other plugin.
+#: includes/class-jiggly-toc-migrate.php:593
+#, php-format
+msgid "%d post has choices saved by the other plugin. They are copied when you apply, without replacing choices already made here."
+msgid_plural "%d posts have choices saved by the other plugin. They are copied when you apply, without replacing choices already made here."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-jiggly-toc-migrate.php:594
+msgid "Alignment, device, word limit, numbering, color and alternative heading text choices on single posts are not copied."
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:599
+msgid "Apply migration"
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:599
+msgid "Cancel"
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:712
+#: includes/class-jiggly-toc-migrate.php:719
+msgid "Unsupported value"
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:717
+msgid "Empty"
+msgstr ""
+
+#. translators: %d: nesting depth saved in LuckyWP.
+#: includes/class-jiggly-toc-migrate.php:1252
+#, php-format
+msgid "LuckyWP limited the nesting depth to %d. There is no depth limit here, so deeper headings are listed too."
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:1255
+msgid "The other plugin did not add the list on its own. Place it with a block or shortcode where you want it."
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:1258
+msgid "This keeps links to headings made with the other plugin working. It also changes the heading links this site uses now, so links already copied from this site may stop jumping to their heading."
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:1260
+msgid "The list stays numbered, but its numbering style may differ."
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:1272
+msgid "Auto insert is off in LuckyWP. Your automatic placement is not changed."
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:1275
+msgid "This appearance setting is not migrated. Check the Appearance tab."
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:1278
+#: includes/class-jiggly-toc-migrate.php:1289
+msgid "The other plugin's show or hide toggle is off, so whether your list starts open is not changed."
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:1281
+msgid "There is no separate skipped heading level setting."
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:1285
+msgid "Your anchor settings are kept: they were already changed here, or the saved value cannot be read."
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:1292
+msgid "This alignment setting is not migrated."
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:1295
+msgid "Custom theme colors from the other plugin cannot be converted to a preset."
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:1298
+msgid "Only pixel widths can be migrated."
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:1303
+msgid "Content types are not changed. Check Show on under Placement."
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:1306
+msgid "Only hex colors can be migrated."
+msgstr ""
+
+#: includes/class-jiggly-toc-migrate.php:1309
+msgid "This setting is not migrated."
+msgstr ""
+
+#: includes/class-jiggly-toc-preview.php:51
+#: includes/class-jiggly-toc-preview.php:319
+msgid "No settings match"
+msgstr ""
+
+#: includes/class-jiggly-toc-preview.php:52
+msgid "1 setting matches"
+msgstr ""
+
+#. translators: %d: number of settings that match the search, always 2 or more.
+#: includes/class-jiggly-toc-preview.php:54
+#, php-format
+msgid "%d settings match"
+msgstr ""
+
+#: includes/class-jiggly-toc-preview.php:68
+msgid "Introduction"
+msgstr ""
+
+#: includes/class-jiggly-toc-preview.php:73
+msgid "Getting started"
+msgstr ""
+
+#: includes/class-jiggly-toc-preview.php:78
+msgid "First steps"
+msgstr ""
+
+#: includes/class-jiggly-toc-preview.php:83
+msgid "Key options"
+msgstr ""
+
+#: includes/class-jiggly-toc-preview.php:88
+msgid "Next steps"
+msgstr ""
+
+#: includes/class-jiggly-toc-preview.php:124
+msgid "No sample headings match the selected heading levels."
+msgstr ""
+
+#: includes/class-jiggly-toc-preview.php:148
+#: includes/class-jiggly-toc-renderer.php:200
+#: includes/settings-schema.php:1075
+msgid "Show"
+msgstr ""
+
+#: includes/class-jiggly-toc-preview.php:149
+#: includes/class-jiggly-toc-renderer.php:201
+#: includes/settings-schema.php:1086
+msgid "Hide"
+msgstr ""
+
+#: includes/class-jiggly-toc-preview.php:221
+msgid "You do not have permission to preview settings."
+msgstr ""
+
+#: includes/class-jiggly-toc-preview.php:256
+#: includes/class-jiggly-toc-preview.php:286
+#: includes/class-jiggly-toc-wizard.php:576
+msgid "Preview"
+msgstr ""
+
+#: includes/class-jiggly-toc-preview.php:262
+#: includes/class-jiggly-toc-preview.php:301
+msgid "Showing the last saved look. Save changes to update without JavaScript."
+msgstr ""
+
+#: includes/class-jiggly-toc-preview.php:287
+msgid "A sample preview of your look and title. Columns, reading time, the Width setting, alignment, font size, flat list and Show more appear only on your site."
+msgstr ""
+
+#: includes/class-jiggly-toc-preview.php:314
+msgid "Search settings"
+msgstr ""
+
+#: includes/class-jiggly-toc-preview.php:315
+msgid "Filter settings..."
+msgstr ""
+
+#: includes/class-jiggly-toc-preview.php:316
+msgid "Clear"
+msgstr ""
+
+#. translators: %d: Estimated reading time in minutes.
+#: includes/class-jiggly-toc-renderer.php:212
+#, php-format
+msgid "%d min read"
+msgstr ""
+
+#: includes/class-jiggly-toc-renderer.php:240
+msgid "Show more"
+msgstr ""
+
+#: includes/class-jiggly-toc-renderer.php:248
+#: includes/settings-schema.php:1439
+msgid "Back to contents"
+msgstr ""
+
+#: includes/class-jiggly-toc-review-prompt.php:181
+msgid "Does Jiggly Table of Contents help? A short review helps others find it."
+msgstr ""
+
+#: includes/class-jiggly-toc-review-prompt.php:182
+msgid "Review on WordPress.org"
+msgstr ""
+
+#: includes/class-jiggly-toc-review-prompt.php:183
+msgid "Dismiss"
+msgstr ""
+
+#: includes/class-jiggly-toc-review-prompt.php:196
+msgid "You do not have permission to dismiss this notice."
+msgstr ""
+
+#: includes/class-jiggly-toc-sitemap.php:125
+msgid "Sitemap"
+msgstr ""
+
+#: includes/class-jiggly-toc-transfer.php:53
+#: includes/class-jiggly-toc-transfer.php:68
+msgid "The JSON file is not a Jiggly Table of Contents settings export."
+msgstr ""
+
+#: includes/class-jiggly-toc-transfer.php:71
+msgid "These settings belong to a different plugin."
+msgstr ""
+
+#: includes/class-jiggly-toc-transfer.php:74
+msgid "This settings schema version is not supported."
+msgstr ""
+
+#: includes/class-jiggly-toc-transfer.php:124
+msgid "Settings imported."
+msgstr ""
+
+#: includes/class-jiggly-toc-transfer.php:126
+msgid "Export settings"
+msgstr ""
+
+#: includes/class-jiggly-toc-transfer.php:127
+msgid "Paste settings JSON"
+msgstr ""
+
+#: includes/class-jiggly-toc-transfer.php:129
+msgid "Or upload a JSON file"
+msgstr ""
+
+#: includes/class-jiggly-toc-transfer.php:132
+msgid "Preview import"
+msgstr ""
+
+#: includes/class-jiggly-toc-transfer.php:150
+#: includes/class-jiggly-toc-transfer.php:229
+msgid "This import preview has expired. Preview the JSON again."
+msgstr ""
+
+#: includes/class-jiggly-toc-transfer.php:153
+msgid "Import preview"
+msgstr ""
+
+#: includes/class-jiggly-toc-transfer.php:155
+msgid "No settings would change."
+msgstr ""
+
+#: includes/class-jiggly-toc-transfer.php:167
+msgid "Confirm import"
+msgstr ""
+
+#: includes/class-jiggly-toc-transfer.php:190
+msgid "The imported JSON must be no larger than 1 MB."
+msgstr ""
+
+#: includes/class-jiggly-toc-transfer.php:194
+msgid "The imported JSON could not be decoded."
+msgstr ""
+
+#: includes/class-jiggly-toc-transfer.php:220
+msgid "You are not allowed to import these settings."
+msgstr ""
+
+#: includes/class-jiggly-toc-transfer.php:252
+msgid "Choose a valid JSON file no larger than 1 MB, or paste JSON."
+msgstr ""
+
+#: includes/class-jiggly-toc-transfer.php:261
+msgid "You are not allowed to manage these settings."
+msgstr ""
+
+#: includes/class-jiggly-toc-widget.php:23
+msgid "Use for a full table of contents with nested heading levels. The list also shows in the content unless you hide it in Settings. Only the first of these sidebar widgets on a page shows."
+msgstr ""
+
+#: includes/class-jiggly-toc-widget.php:115
+#: includes/easy-mode.php:195
+#: includes/settings-schema.php:1133
+msgid "Follow dark mode"
+msgstr ""
+
+#: includes/class-jiggly-toc-widget.php:116
+msgid "Switches the light styles to dark colors when the visitor's device or your theme uses dark mode."
+msgstr ""
+
+#: includes/class-jiggly-toc-widget.php:132
+#: includes/easy-mode.php:201
+#: includes/settings-schema.php:1345
+msgid "Open by default"
+msgstr ""
+
+#: includes/class-jiggly-toc-widget.php:146
+msgid "Current heading text color"
+msgstr ""
+
+#: includes/class-jiggly-toc-widget.php:147
+msgid "Current heading background color"
+msgstr ""
+
+#: includes/class-jiggly-toc-widget.php:154
+msgid "A hex color. Shows when the current heading is highlighted."
+msgstr ""
+
+#: includes/class-jiggly-toc-widget.php:160
+msgid "Leave empty to use the site setting."
+msgstr ""
+
+#: includes/class-jiggly-toc-widget.php:285
+#: includes/settings-schema.php:1389
+msgid "Highlight the current heading"
+msgstr ""
+
+#: includes/class-jiggly-toc-widget.php:286
+#: includes/easy-mode.php:207
+#: includes/settings-schema.php:1143
+msgid "Numbered list"
+msgstr ""
+
+#: includes/class-jiggly-toc-widget.php:287
+msgid "Close on phones"
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:95
+msgid "Run guided setup again"
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:95
+msgid "Run guided setup"
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:169
+msgid "Table of Contents Setup"
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:170
+msgid "Setup Wizard"
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:203
+msgid "Set up Jiggly Table of Contents, 4 short steps."
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:204
+msgid "Start guided setup"
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:205
+#: includes/class-jiggly-toc-wizard.php:457
+msgid "Skip setup"
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:268
+msgid "You do not have permission to change settings."
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:325
+msgid "You do not have permission to skip setup."
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:406
+msgid "You do not have permission to view this page."
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:412
+msgid "Site type"
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:414
+msgid "Look"
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:415
+msgid "Done"
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:419
+msgid "Jiggly Table of Contents Setup"
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:421
+msgid "Setup steps"
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:450
+msgid "Back"
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:453
+msgid "Go to settings"
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:455
+msgid "Save and continue"
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:469
+msgid "Blog or personal site"
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:470
+msgid "Shows the table of contents when a post has 3 or more headings (H2 to H4)."
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:473
+msgid "Documentation or knowledge base"
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:474
+msgid "Shows from 2 headings and includes deeper levels (H2 to H5)."
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:477
+msgid "Online store"
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:478
+msgid "Keeps product guides compact with 3 or more headings (H2 to H3)."
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:481
+msgid "Other"
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:482
+msgid "Balanced defaults: 3 or more headings (H2 to H4)."
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:485
+msgid "Step 1: What kind of site is this?"
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:486
+msgid "We use this only to pick sensible defaults for minimum headings and heading levels."
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:487
+msgid "What kind of site is this?"
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:512
+msgid "Manual (block or shortcode only)"
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:523
+msgid "Step 2: Where should it appear?"
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:524
+msgid "Choose automatic placement or insert the table of contents manually."
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:525
+msgid "Where should it appear?"
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:548
+msgid "Step 3: Choose a look"
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:549
+msgid "Pick one of the five looks and an optional color theme."
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:564
+#: includes/easy-mode.php:172
+#: includes/settings-schema.php:1113
+msgid "Color theme"
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:589
+msgid "Step 4: You are ready to go"
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:590
+msgid "Your table of contents is configured. You can also place it by hand in the content of a post or page that can show it, with a block or shortcode (not in widgets or theme templates):"
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:592
+msgid "Shortcode:"
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:593
+msgid "Block name:"
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:594
+msgid "Sample post:"
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:594
+msgid "View a sample post"
+msgstr ""
+
+#: includes/class-jiggly-toc-wizard.php:594
+msgid "Create your first post"
+msgstr ""
+
+#: includes/easy-mode.php:18
+msgid "Pick where the table of contents goes and how it looks. Switch to Advanced mode for heading levels, anchors, the jump offset, colors and more."
+msgstr ""
+
+#: includes/easy-mode.php:30
+msgid "before the first heading"
+msgstr ""
+
+#: includes/easy-mode.php:31
+msgid "at the top of the content"
+msgstr ""
+
+#: includes/easy-mode.php:32
+msgid "after the first paragraph"
+msgstr ""
+
+#: includes/easy-mode.php:33
+msgid "at the bottom of the content"
+msgstr ""
+
+#: includes/easy-mode.php:34
+msgid "only where you add the block or shortcode"
+msgstr ""
+
+#: includes/easy-mode.php:35
+msgid "after the first heading"
+msgstr ""
+
+#: includes/easy-mode.php:36
+msgid "before the second heading"
+msgstr ""
+
+#: includes/easy-mode.php:37
+msgid "after the second heading"
+msgstr ""
+
+#: includes/easy-mode.php:38
+msgid "after the number of paragraphs you chose"
+msgstr ""
+
+#: includes/easy-mode.php:39
+msgid "after the first image"
+msgstr ""
+
+#: includes/easy-mode.php:40
+msgid "before the first heading, floated left on wider screens"
+msgstr ""
+
+#: includes/easy-mode.php:41
+msgid "before the first heading, floated right on wider screens"
+msgstr ""
+
+#: includes/easy-mode.php:65
+msgid "no content types"
+msgstr ""
+
+#: includes/easy-mode.php:69
+msgid "Turn on Enable table of contents above and save to add it to your content."
+msgstr ""
+
+#. translators: 1: placement phrase, 2: minimum heading count, 3: list of content types.
+#: includes/easy-mode.php:75
+#, php-format
+msgid "The table of contents is added %1$s when there are at least %2$d headings. It is available on: %3$s."
+msgstr ""
+
+#: includes/easy-mode.php:81
+msgid "The table of contents is off, so none is added to your pages. The sitemap shortcode still works."
+msgstr ""
+
+#: includes/easy-mode.php:86
+msgid "Status"
+msgstr ""
+
+#: includes/easy-mode.php:87
+msgid "Shows whether visitors see a table of contents."
+msgstr ""
+
+#: includes/easy-mode.php:90
+#: includes/settings-schema.php:576
+msgid "Enable table of contents"
+msgstr ""
+
+#: includes/easy-mode.php:111
+msgid "Choose where the table of contents is added on its own. A block or shortcode in a post always wins."
+msgstr ""
+
+#: includes/easy-mode.php:118
+msgid "Before 1st heading"
+msgstr ""
+
+#: includes/easy-mode.php:122
+msgid "Top of post"
+msgstr ""
+
+#: includes/easy-mode.php:126
+msgid "After 1st paragraph"
+msgstr ""
+
+#: includes/easy-mode.php:130
+msgid "Bottom of post"
+msgstr ""
+
+#: includes/easy-mode.php:142
+msgid "Choose how the table of contents looks. It uses your theme fonts. Card, Boxed and Dark set their own colors."
+msgstr ""
+
+#: includes/easy-mode.php:173
+msgid "Pick a ready-made set of colors so the table stands out from the page."
+msgstr ""
+
+#: includes/easy-mode.php:178
+msgid "None"
+msgstr ""
+
+#: includes/easy-mode.php:179
+#: includes/settings-schema.php:1117
+msgid "Ocean"
+msgstr ""
+
+#: includes/easy-mode.php:180
+#: includes/settings-schema.php:1118
+msgid "Sunset"
+msgstr ""
+
+#: includes/easy-mode.php:181
+#: includes/settings-schema.php:1119
+msgid "Forest"
+msgstr ""
+
+#: includes/easy-mode.php:182
+#: includes/settings-schema.php:1120
+msgid "Slate"
+msgstr ""
+
+#: includes/easy-mode.php:183
+#: includes/settings-schema.php:1121
+msgid "Rose"
+msgstr ""
+
+#: includes/easy-mode.php:184
+#: includes/settings-schema.php:1122
+msgid "Sand"
+msgstr ""
+
+#: includes/easy-mode.php:190
+msgid "Behavior"
+msgstr ""
+
+#: includes/easy-mode.php:191
+msgid "How the list opens, numbers and scrolls."
+msgstr ""
+
+#: includes/easy-mode.php:197
+#: includes/settings-schema.php:1137
+msgid "Switches the light styles to dark colors when the visitor's device uses dark mode, or your theme marks dark mode in a common way. Color themes keep their own colors."
+msgstr ""
+
+#: includes/easy-mode.php:203
+msgid "Show the list expanded when the page loads."
+msgstr ""
+
+#: includes/easy-mode.php:209
+msgid "Number the entries instead of using bullets."
+msgstr ""
+
+#: includes/easy-mode.php:213
+#: includes/settings-schema.php:1153
+msgid "Reading time"
+msgstr ""
+
+#: includes/easy-mode.php:215
+msgid "Show the reading time in the header. Paginated posts count the current page only. Sidebar widgets do not show it."
+msgstr ""
+
+#: includes/easy-mode.php:219
+msgid "Two columns on wide screens"
+msgstr ""
+
+#: includes/easy-mode.php:221
+msgid "Use two columns at 768 pixels and wider. A saved three column setting stays at three."
+msgstr ""
+
+#: includes/easy-mode.php:225
+msgid "Smooth scroll"
+msgstr ""
+
+#: includes/easy-mode.php:227
+msgid "Glide to the heading. Skipped for visitors who prefer reduced motion."
+msgstr ""
+
+#: includes/easy-mode.php:231
+#: includes/settings-schema.php:1355
+msgid "Close on small screens"
+msgstr ""
+
+#: includes/easy-mode.php:233
+msgid "Start closed on phones. Uses a tiny script, so the layout can shift slightly."
+msgstr ""
+
+#: includes/settings-schema.php:35
+msgid "Block, shortcode or automatic placement"
+msgstr ""
+
+#: includes/settings-schema.php:36
+msgid "Native collapsible list, no JavaScript needed"
+msgstr ""
+
+#: includes/settings-schema.php:37
+msgid "Readable anchors that work in any language"
+msgstr ""
+
+#: includes/settings-schema.php:38
+msgid "Adjustable jump offset to keep headings clear of a sticky header"
+msgstr ""
+
+#: includes/settings-schema.php:59
+msgid "Placement and rules"
+msgstr ""
+
+#: includes/settings-schema.php:61
+msgid "Where the table of contents appears and which content gets one"
+msgstr ""
+
+#: includes/settings-schema.php:64
+msgid "Headings and anchors"
+msgstr ""
+
+#: includes/settings-schema.php:66
+msgid "Which heading levels are listed, anchor ids and jump offset"
+msgstr ""
+
+#: includes/settings-schema.php:69
+msgid "Appearance"
+msgstr ""
+
+#: includes/settings-schema.php:71
+msgid "Title, style, numbering, color and width"
+msgstr ""
+
+#: includes/settings-schema.php:74
+msgid "Compatibility"
+msgstr ""
+
+#: includes/settings-schema.php:76
+msgid "Shortcode aliases, filter priority and data options"
+msgstr ""
+
+#: includes/settings-schema.php:98
+msgid "Posts"
+msgstr ""
+
+#: includes/settings-schema.php:99
+msgid "Pages"
+msgstr ""
+
+#: includes/settings-schema.php:239
+msgid "Leading zero (01, 02, 03)"
+msgstr ""
+
+#: includes/settings-schema.php:240
+msgid "Lowercase letters (a, b, c)"
+msgstr ""
+
+#: includes/settings-schema.php:241
+msgid "Uppercase letters (A, B, C)"
+msgstr ""
+
+#: includes/settings-schema.php:242
+msgid "Lowercase Roman (i, ii, iii)"
+msgstr ""
+
+#: includes/settings-schema.php:243
+msgid "Uppercase Roman (I, II, III)"
+msgstr ""
+
+#: includes/settings-schema.php:244
+msgid "Lowercase Greek"
+msgstr ""
+
+#: includes/settings-schema.php:245
+msgid "Armenian"
+msgstr ""
+
+#: includes/settings-schema.php:246
+msgid "Armenian lowercase"
+msgstr ""
+
+#: includes/settings-schema.php:247
+msgid "Georgian"
+msgstr ""
+
+#: includes/settings-schema.php:248
+msgid "Khmer"
+msgstr ""
+
+#: includes/settings-schema.php:249
+msgid "CJK decimal"
+msgstr ""
+
+#: includes/settings-schema.php:250
+msgid "CJK ideographic"
+msgstr ""
+
+#: includes/settings-schema.php:251
+msgid "Heavenly stems"
+msgstr ""
+
+#: includes/settings-schema.php:252
+msgid "Earthly branches"
+msgstr ""
+
+#: includes/settings-schema.php:253
+msgid "Traditional Chinese"
+msgstr ""
+
+#: includes/settings-schema.php:254
+msgid "Traditional Chinese formal"
+msgstr ""
+
+#: includes/settings-schema.php:255
+msgid "Japanese"
+msgstr ""
+
+#: includes/settings-schema.php:256
+msgid "Japanese formal"
+msgstr ""
+
+#: includes/settings-schema.php:257
+msgid "Hiragana"
+msgstr ""
+
+#: includes/settings-schema.php:258
+msgid "Hiragana iroha"
+msgstr ""
+
+#: includes/settings-schema.php:259
+msgid "Katakana"
+msgstr ""
+
+#: includes/settings-schema.php:260
+msgid "Katakana iroha"
+msgstr ""
+
+#: includes/settings-schema.php:261
+msgid "Korean Hangul formal"
+msgstr ""
+
+#: includes/settings-schema.php:262
+msgid "Korean Hanja"
+msgstr ""
+
+#: includes/settings-schema.php:263
+msgid "Korean Hanja formal"
+msgstr ""
+
+#: includes/settings-schema.php:264
+msgid "Hangul syllables"
+msgstr ""
+
+#: includes/settings-schema.php:265
+msgid "Hangul consonants"
+msgstr ""
+
+#: includes/settings-schema.php:266
+msgid "Ethiopic"
+msgstr ""
+
+#: includes/settings-schema.php:267
+msgid "Gujarati"
+msgstr ""
+
+#: includes/settings-schema.php:268
+msgid "Gurmukhi"
+msgstr ""
+
+#: includes/settings-schema.php:269
+msgid "Kannada"
+msgstr ""
+
+#: includes/settings-schema.php:270
+msgid "Lao"
+msgstr ""
+
+#: includes/settings-schema.php:271
+msgid "Malayalam"
+msgstr ""
+
+#: includes/settings-schema.php:272
+msgid "Mongolian"
+msgstr ""
+
+#: includes/settings-schema.php:273
+msgid "Myanmar"
+msgstr ""
+
+#: includes/settings-schema.php:274
+msgid "Odia"
+msgstr ""
+
+#: includes/settings-schema.php:275
+msgid "Tamil"
+msgstr ""
+
+#: includes/settings-schema.php:276
+msgid "Telugu"
+msgstr ""
+
+#: includes/settings-schema.php:277
+msgid "Tibetan"
+msgstr ""
+
+#: includes/settings-schema.php:278
+msgid "Urdu"
+msgstr ""
+
+#: includes/settings-schema.php:399
+msgid "Theme default"
+msgstr ""
+
+#: includes/settings-schema.php:400
+msgid "Normal (400)"
+msgstr ""
+
+#: includes/settings-schema.php:401
+msgid "Medium (500)"
+msgstr ""
+
+#: includes/settings-schema.php:402
+msgid "Semibold (600)"
+msgstr ""
+
+#: includes/settings-schema.php:403
+msgid "Bold (700)"
+msgstr ""
+
+#: includes/settings-schema.php:404
+msgid "Extra bold (800)"
+msgstr ""
+
+#: includes/settings-schema.php:500
+msgid "First section"
+msgstr ""
+
+#: includes/settings-schema.php:501
+msgid "More details"
+msgstr ""
+
+#: includes/settings-schema.php:518
+msgid "Page introduction."
+msgstr ""
+
+#: includes/settings-schema.php:535
+msgid "While Pages is selected under Show on, automatic placement also adds a table of contents to pages with enough headings. The front page is skipped."
+msgstr ""
+
+#: includes/settings-schema.php:536
+msgid "Show a preview"
+msgstr ""
+
+#: includes/settings-schema.php:580
+msgid "Add a table of contents to your content. Off: no table of contents is added and no files are loaded. The sitemap shortcode still works."
+msgstr ""
+
+#: includes/settings-schema.php:586
+#: includes/settings-schema.php:1194
+msgid "Show on"
+msgstr ""
+
+#: includes/settings-schema.php:591
+msgid "Content types that can show a table of contents. Products are off by default so shop pages stay clean."
+msgstr ""
+
+#: includes/settings-schema.php:597
+msgid "Page automatic placement warning"
+msgstr ""
+
+#: includes/settings-schema.php:604
+msgid "Shows a style example when Pages is selected under Show on and Automatic placement is not Block or shortcode only. On the site, automatic placement runs only when the table of contents is on and all placement rules are met."
+msgstr ""
+
+#: includes/settings-schema.php:610
+msgid "Automatic placement"
+msgstr ""
+
+#: includes/settings-schema.php:628
+msgid "Where the table of contents is added on its own. A block or shortcode in the content always wins and is never doubled. Without an image, \"After the first image\" uses the first heading. With only one listed heading, the second heading choices use it."
+msgstr ""
+
+#: includes/settings-schema.php:634
+msgid "Paragraph count"
+msgstr ""
+
+#: includes/settings-schema.php:642
+msgid "Used when placement is after a number of paragraphs."
+msgstr ""
+
+#: includes/settings-schema.php:655
+msgid "Automatic placement is skipped when the content has fewer headings than this."
+msgstr ""
+
+#: includes/settings-schema.php:661
+msgid "Minimum words"
+msgstr ""
+
+#: includes/settings-schema.php:669
+msgid "Skip the table of contents when the rendered post has fewer words. Zero turns this rule off. Sidebar widgets do not use this rule."
+msgstr ""
+
+#: includes/settings-schema.php:675
+msgid "Combine paginated posts"
+msgstr ""
+
+#: includes/settings-schema.php:679
+msgid "For posts split into pages with the Page Break block, list the headings of every page in the table of contents. Links to other pages go to that page."
+msgstr ""
+
+#: includes/settings-schema.php:685
+msgid "Hide the in-content table of contents when the sidebar widget is active"
+msgstr ""
+
+#: includes/settings-schema.php:689
+msgid "By default, an automatically placed list and the sidebar widget both show. Turn this on to show only the widget. On a post that contains a table of contents block or shortcode, the widget does not show."
+msgstr ""
+
+#: includes/settings-schema.php:703
+msgid "Used by \"After the first image\". 2 places the list after the second image, and so on. With fewer images, the first heading is used."
+msgstr ""
+
+#: includes/settings-schema.php:709
+msgid "Automatic placement on a static front page"
+msgstr ""
+
+#: includes/settings-schema.php:713
+msgid "By default the front page gets no automatic table of contents. The content type must also be ticked under Show on."
+msgstr ""
+
+#: includes/settings-schema.php:719
+msgid "Exclusions"
+msgstr ""
+
+#: includes/settings-schema.php:727
+msgid "Skip headings with these classes"
+msgstr ""
+
+#: includes/settings-schema.php:732
+msgid "One CSS class per line, with or without the leading dot. A heading is skipped when it has the class or sits inside an element that has it. Anything that is not a plain class name is ignored."
+msgstr ""
+
+#: includes/settings-schema.php:738
+msgid "Skip headings with these HTML ids"
+msgstr ""
+
+#: includes/settings-schema.php:744
+msgid "One id per line, with or without the leading #. A heading is skipped when it has the id or sits inside an element that has it. Ids are case sensitive and must already be in your content, such as an HTML anchor set in the editor."
+msgstr ""
+
+#: includes/settings-schema.php:750
+msgid "Skip headings by text"
+msgstr ""
+
+#: includes/settings-schema.php:756
+msgid "One rule per line. Use exact text such as Share, or a star wildcard such as Related*."
+msgstr ""
+
+#: includes/settings-schema.php:770
+msgid "Headings to list"
+msgstr ""
+
+#: includes/settings-schema.php:782
+msgid "Which heading levels appear in the list. If none are ticked, H2 to H4 are used."
+msgstr ""
+
+#: includes/settings-schema.php:788
+msgid "Anchors and scrolling"
+msgstr ""
+
+#: includes/settings-schema.php:796
+msgid "Anchor format"
+msgstr ""
+
+#: includes/settings-schema.php:799
+msgid "Readable, any language (current)"
+msgstr ""
+
+#: includes/settings-schema.php:800
+msgid "Lowercase with dashes"
+msgstr ""
+
+#: includes/settings-schema.php:801
+msgid "Latin letters only"
+msgstr ""
+
+#: includes/settings-schema.php:802
+msgid "Underscores, Easy Table of Contents style"
+msgstr ""
+
+#: includes/settings-schema.php:803
+msgid "Hyphens, Easy Table of Contents style"
+msgstr ""
+
+#: includes/settings-schema.php:804
+msgid "Underscores, LuckyWP style"
+msgstr ""
+
+#: includes/settings-schema.php:805
+msgid "Hyphens, LuckyWP style"
+msgstr ""
+
+#: includes/settings-schema.php:806
+msgid "Underscores, LuckyWP style, any language"
+msgstr ""
+
+#: includes/settings-schema.php:807
+msgid "Hyphens, LuckyWP style, any language"
+msgstr ""
+
+#: includes/settings-schema.php:808
+msgid "Numbered, LuckyWP style (lwptoc1, lwptoc2)"
+msgstr ""
+
+#: includes/settings-schema.php:812
+msgid "Changes the end of the link when someone clicks a heading. Existing ids already in your content are kept."
+msgstr ""
+
+#: includes/settings-schema.php:818
+msgid "Lowercase anchor ids"
+msgstr ""
+
+#: includes/settings-schema.php:822
+msgid "Make generated anchor ids lowercase. Headings that already have an id keep it exactly as it is."
+msgstr ""
+
+#: includes/settings-schema.php:828
+msgid "Anchor id prefix"
+msgstr ""
+
+#: includes/settings-schema.php:833
+msgid "Put in front of every id this plugin creates, such as toc-. Letters, numbers, dashes and underscores. Changing it changes existing heading links. Not used with the link formats of other plugins."
+msgstr ""
+
+#: includes/settings-schema.php:839
+msgid "Add heading ids without a list on"
+msgstr ""
+
+#: includes/settings-schema.php:844
+msgid "On these content types, headings get ids even when the page shows no table of contents, so links to a heading still work."
+msgstr ""
+
+#: includes/settings-schema.php:850
+msgid "Use full page addresses in list links"
+msgstr ""
+
+#: includes/settings-schema.php:854
+msgid "Each link carries the address of the page as well as the heading, for feeds or tools that read the page elsewhere."
+msgstr ""
+
+#: includes/settings-schema.php:860
+msgid "Show the list without links"
+msgstr ""
+
+#: includes/settings-schema.php:864
+msgid "Headings are listed as plain text. Jumping, the current heading highlight and layouts that jump between headings stop working."
+msgstr ""
+
+#: includes/settings-schema.php:870
+msgid "Message when there are no headings"
+msgstr ""
+
+#: includes/settings-schema.php:874
+msgid "Shown to visitors only where you placed the block or shortcode. Leave empty to show nothing."
+msgstr ""
+
+#: includes/settings-schema.php:880
+msgid "Desktop jump offset (px)"
+msgstr ""
+
+#: includes/settings-schema.php:887
+msgid "Space left above a heading after a jump, so a sticky header does not cover it. At 80, a taller sticky header is measured and cleared for you. Any other value is used as set."
+msgstr ""
+
+#: includes/settings-schema.php:893
+msgid "Mobile jump offset (px)"
+msgstr ""
+
+#: includes/settings-schema.php:900
+msgid "Space left above a heading after a jump on screens narrower than 768 px. At 80, a taller sticky header is measured and cleared for you."
+msgstr ""
+
+#: includes/settings-schema.php:906
+msgid "Smooth scrolling"
+msgstr ""
+
+#: includes/settings-schema.php:910
+msgid "Glide to the heading instead of jumping. Done with CSS only, and skipped for visitors who prefer reduced motion."
+msgstr ""
+
+#: includes/settings-schema.php:916
+msgid "Layout"
+msgstr ""
+
+#: includes/settings-schema.php:924
+msgid "Width"
+msgstr ""
+
+#: includes/settings-schema.php:927
+msgid "Automatic"
+msgstr ""
+
+#: includes/settings-schema.php:928
+msgid "Full width"
+msgstr ""
+
+#: includes/settings-schema.php:929
+msgid "Custom"
+msgstr ""
+
+#: includes/settings-schema.php:933
+msgid "Choose how wide the table of contents can be."
+msgstr ""
+
+#: includes/settings-schema.php:939
+msgid "Custom width (px)"
+msgstr ""
+
+#: includes/settings-schema.php:947
+msgid "Used when Width is set to Custom."
+msgstr ""
+
+#: includes/settings-schema.php:953
+msgid "Alignment"
+msgstr ""
+
+#: includes/settings-schema.php:956
+msgid "Left"
+msgstr ""
+
+#: includes/settings-schema.php:957
+msgid "Center"
+msgstr ""
+
+#: includes/settings-schema.php:958
+msgid "Right"
+msgstr ""
+
+#: includes/settings-schema.php:962
+msgid "Left and right follow the page writing direction."
+msgstr ""
+
+#: includes/settings-schema.php:968
+msgid "Font size"
+msgstr ""
+
+#: includes/settings-schema.php:971
+msgid "Small"
+msgstr ""
+
+#: includes/settings-schema.php:972
+msgid "Normal"
+msgstr ""
+
+#: includes/settings-schema.php:973
+msgid "Large"
+msgstr ""
+
+#: includes/settings-schema.php:977
+msgid "Choose a smaller or larger text size for the table of contents."
+msgstr ""
+
+#: includes/settings-schema.php:983
+msgid "Title font size (px)"
+msgstr ""
+
+#: includes/settings-schema.php:991
+msgid "Zero keeps the normal size. Other values run from 10 to 48."
+msgstr ""
+
+#: includes/settings-schema.php:997
+msgid "Title font weight"
+msgstr ""
+
+#: includes/settings-schema.php:1003
+msgid "How heavy the title text looks."
+msgstr ""
+
+#: includes/settings-schema.php:1009
+msgid "Item font size (px)"
+msgstr ""
+
+#: includes/settings-schema.php:1017
+msgid "Size of the list entries. Zero keeps the normal size. Other values run from 10 to 48."
+msgstr ""
+
+#: includes/settings-schema.php:1023
+msgid "Item font weight"
+msgstr ""
+
+#: includes/settings-schema.php:1029
+msgid "How heavy the list links look."
+msgstr ""
+
+#: includes/settings-schema.php:1035
+msgid "Flat list"
+msgstr ""
+
+#: includes/settings-schema.php:1039
+msgid "Shows every heading at one level without nesting."
+msgstr ""
+
+#: includes/settings-schema.php:1049
+msgid "Shown above the list. If you empty it, the word Contents is used."
+msgstr ""
+
+#: includes/settings-schema.php:1055
+msgid "Title HTML tag"
+msgstr ""
+
+#: includes/settings-schema.php:1058
+msgid "Plain text (span)"
+msgstr ""
+
+#: includes/settings-schema.php:1059
+msgid "Heading 2 (h2)"
+msgstr ""
+
+#: includes/settings-schema.php:1060
+msgid "Heading 3 (h3)"
+msgstr ""
+
+#: includes/settings-schema.php:1061
+msgid "Heading 4 (h4)"
+msgstr ""
+
+#: includes/settings-schema.php:1062
+msgid "Heading 5 (h5)"
+msgstr ""
+
+#: includes/settings-schema.php:1063
+msgid "Heading 6 (h6)"
+msgstr ""
+
+#: includes/settings-schema.php:1068
+msgid "Changes the page markup around the title. The look stays the same. The title is never listed in the table of contents."
+msgstr ""
+
+#: includes/settings-schema.php:1074
+msgid "Show label"
+msgstr ""
+
+#: includes/settings-schema.php:1079
+msgid "Screen reader text announced when the table of contents is closed."
+msgstr ""
+
+#: includes/settings-schema.php:1085
+msgid "Hide label"
+msgstr ""
+
+#: includes/settings-schema.php:1090
+msgid "Screen reader text announced when the table of contents is open."
+msgstr ""
+
+#: includes/settings-schema.php:1107
+msgid "The look of the table of contents. Your theme fonts are used. Card, Boxed and Dark set their own colors."
+msgstr ""
+
+#: includes/settings-schema.php:1116
+msgid "Look only (no color theme)"
+msgstr ""
+
+#: includes/settings-schema.php:1127
+msgid "A ready-made set of colors for the card. It works with every look."
+msgstr ""
+
+#: includes/settings-schema.php:1147
+msgid "Number the entries. Off: bullets are used."
+msgstr ""
+
+#: includes/settings-schema.php:1158
+msgid "Show the reading time in the table of contents header. Paginated posts count the current page only. Sidebar widgets do not show it."
+msgstr ""
+
+#: includes/settings-schema.php:1164
+msgid "Reading speed in words per minute"
+msgstr ""
+
+#: includes/settings-schema.php:1172
+msgid "Used to calculate the total reading time."
+msgstr ""
+
+#: includes/settings-schema.php:1178
+msgid "List columns"
+msgstr ""
+
+#: includes/settings-schema.php:1181
+msgid "One column"
+msgstr ""
+
+#: includes/settings-schema.php:1182
+msgid "Two columns"
+msgstr ""
+
+#: includes/settings-schema.php:1183
+msgid "Three columns"
+msgstr ""
+
+#: includes/settings-schema.php:1188
+msgid "Two columns start at 768 pixels. Three columns start with two at 768 pixels, then use three at 1024 pixels."
+msgstr ""
+
+#: includes/settings-schema.php:1197
+msgid "Phone"
+msgstr ""
+
+#: includes/settings-schema.php:1198
+msgid "Tablet"
+msgstr ""
+
+#: includes/settings-schema.php:1199
+msgid "Desktop"
+msgstr ""
+
+#: includes/settings-schema.php:1204
+msgid "Choose the screen sizes where the table of contents is visible."
+msgstr ""
+
+#: includes/settings-schema.php:1210
+msgid "Add nofollow to links"
+msgstr ""
+
+#: includes/settings-schema.php:1215
+msgid "Add rel=\"nofollow\" to every table of contents link."
+msgstr ""
+
+#: includes/settings-schema.php:1221
+msgid "Collapse long lists after"
+msgstr ""
+
+#: includes/settings-schema.php:1229
+msgid "Put extra top-level items under Show more. Zero leaves the full list open."
+msgstr ""
+
+#: includes/settings-schema.php:1235
+msgid "Numbering style"
+msgstr ""
+
+#: includes/settings-schema.php:1238
+msgid "Numbers on every level (1, 2, 3)"
+msgstr ""
+
+#: includes/settings-schema.php:1239
+msgid "1, A, i by level (default)"
+msgstr ""
+
+#: includes/settings-schema.php:1240
+msgid "Numbers on the top level only"
+msgstr ""
+
+#: includes/settings-schema.php:1244
+msgid "How numbers look on nested levels. Used only when Numbered list is on."
+msgstr ""
+
+#: includes/settings-schema.php:1250
+msgid "Number format"
+msgstr ""
+
+#: includes/settings-schema.php:1253
+msgid "Standard (1, 2, 3)"
+msgstr ""
+
+#: includes/settings-schema.php:1254
+msgid "Arabic (١, ٢, ٣)"
+msgstr ""
+
+#: includes/settings-schema.php:1255
+msgid "Persian (۱, ۲, ۳)"
+msgstr ""
+
+#: includes/settings-schema.php:1256
+msgid "Devanagari (१, २, ३)"
+msgstr ""
+
+#: includes/settings-schema.php:1257
+msgid "Thai (๑, ๒, ๓)"
+msgstr ""
+
+#: includes/settings-schema.php:1258
+msgid "Simplified Chinese (一, 二, 三)"
+msgstr ""
+
+#: includes/settings-schema.php:1259
+msgid "Simplified Chinese formal (壹, 贰, 叁)"
+msgstr ""
+
+#: includes/settings-schema.php:1260
+msgid "Bengali (১, ২, ৩)"
+msgstr ""
+
+#: includes/settings-schema.php:1261
+msgid "Hebrew (א, ב, ג)"
+msgstr ""
+
+#: includes/settings-schema.php:1266
+msgid "Digits used when Numbered list is on. A format other than Standard uses the same digits on every level."
+msgstr ""
+
+#: includes/settings-schema.php:1272
+msgid "After each number"
+msgstr ""
+
+#: includes/settings-schema.php:1275
+msgid "Period (1.)"
+msgstr ""
+
+#: includes/settings-schema.php:1276
+msgid "Parenthesis (1))"
+msgstr ""
+
+#: includes/settings-schema.php:1280
+msgid "Used when Numbered list is on. Browsers without marker styling keep the period."
+msgstr ""
+
+#: includes/settings-schema.php:1286
+msgid "Bullet style"
+msgstr ""
+
+#: includes/settings-schema.php:1289
+msgid "Standard"
+msgstr ""
+
+#: includes/settings-schema.php:1290
+msgid "Disc on every level"
+msgstr ""
+
+#: includes/settings-schema.php:1291
+msgid "Circle"
+msgstr ""
+
+#: includes/settings-schema.php:1292
+msgid "Square"
+msgstr ""
+
+#: includes/settings-schema.php:1293
+msgid "Hyphen"
+msgstr ""
+
+#: includes/settings-schema.php:1294
+msgid "Open triangle"
+msgstr ""
+
+#: includes/settings-schema.php:1295
+msgid "Closed triangle"
+msgstr ""
+
+#: includes/settings-schema.php:1296
+msgid "No bullet"
+msgstr ""
+
+#: includes/settings-schema.php:1300
+msgid "Used when Numbered list is off."
+msgstr ""
+
+#: includes/settings-schema.php:1306
+msgid "Title row"
+msgstr ""
+
+#: includes/settings-schema.php:1309
+msgid "Title with a show and hide button"
+msgstr ""
+
+#: includes/settings-schema.php:1310
+msgid "Title only, list always open"
+msgstr ""
+
+#: includes/settings-schema.php:1311
+msgid "No title row, list always open"
+msgstr ""
+
+#: includes/settings-schema.php:1315
+msgid "With the list always open, the open and close settings have no effect."
+msgstr ""
+
+#: includes/settings-schema.php:1321
+msgid "Shorten entries longer than (characters)"
+msgstr ""
+
+#: includes/settings-schema.php:1329
+msgid "Zero keeps every entry whole. A shortened entry shows the full heading on hover."
+msgstr ""
+
+#: includes/settings-schema.php:1335
+msgid "Do not load the plugin CSS"
+msgstr ""
+
+#: includes/settings-schema.php:1339
+msgid "For sites that style the list in the theme. Styles, colors, columns, sticky, device hiding and number formats set here stop working."
+msgstr ""
+
+#: includes/settings-schema.php:1349
+msgid "Show the list expanded. Visitors can always open and close it."
+msgstr ""
+
+#: includes/settings-schema.php:1359
+msgid "Start closed on phones. This needs a tiny script that runs after the page paints, so the layout can shift slightly."
+msgstr ""
+
+#: includes/settings-schema.php:1365
+msgid "Sticky table of contents"
+msgstr ""
+
+#: includes/settings-schema.php:1369
+msgid "Keep the table of contents at the top while the page scrolls. This applies to a list in a sidebar or column on screens 768 px wide and larger, including a column block inside the article. A list placed directly in the article text does not stick, and the compact widget does not stick."
+msgstr ""
+
+#: includes/settings-schema.php:1375
+msgid "Sticky top offset (px)"
+msgstr ""
+
+#: includes/settings-schema.php:1383
+msgid "Space above the sticky table of contents. Increase it when your theme has a fixed header."
+msgstr ""
+
+#: includes/settings-schema.php:1393
+msgid "Highlight the link for the heading that is currently in view."
+msgstr ""
+
+#: includes/settings-schema.php:1399
+msgid "Collapse toggle icon"
+msgstr ""
+
+#: includes/settings-schema.php:1402
+msgid "Chevron"
+msgstr ""
+
+#: includes/settings-schema.php:1403
+msgid "Plus and minus"
+msgstr ""
+
+#: includes/settings-schema.php:1404
+msgid "Caret"
+msgstr ""
+
+#: includes/settings-schema.php:1408
+msgid "Choose the icon shown beside the collapsible title."
+msgstr ""
+
+#: includes/settings-schema.php:1414
+msgid "Back-to-contents link"
+msgstr ""
+
+#: includes/settings-schema.php:1418
+msgid "Show a small link after the table of contents has scrolled out of view."
+msgstr ""
+
+#: includes/settings-schema.php:1424
+msgid "Back-to-contents position"
+msgstr ""
+
+#: includes/settings-schema.php:1427
+msgid "Bottom right"
+msgstr ""
+
+#: includes/settings-schema.php:1428
+msgid "Bottom left"
+msgstr ""
+
+#: includes/settings-schema.php:1432
+msgid "The side follows the page direction on right-to-left sites."
+msgstr ""
+
+#: includes/settings-schema.php:1438
+msgid "Back-to-contents label"
+msgstr ""
+
+#: includes/settings-schema.php:1443
+msgid "Text shown in the return link."
+msgstr ""
+
+#: includes/settings-schema.php:1449
+msgid "Color and width"
+msgstr ""
+
+#: includes/settings-schema.php:1457
+msgid "Background color"
+msgstr ""
+
+#: includes/settings-schema.php:1461
+#: includes/settings-schema.php:1471
+#: includes/settings-schema.php:1481
+#: includes/settings-schema.php:1491
+msgid "Leave empty to use the look or color theme."
+msgstr ""
+
+#: includes/settings-schema.php:1467
+msgid "Text color"
+msgstr ""
+
+#: includes/settings-schema.php:1477
+msgid "Border color"
+msgstr ""
+
+#: includes/settings-schema.php:1487
+msgid "Link color"
+msgstr ""
+
+#: includes/settings-schema.php:1497
+msgid "Title color"
+msgstr ""
+
+#: includes/settings-schema.php:1501
+msgid "Used in light and dark mode. Leave empty to use the text color."
+msgstr ""
+
+#: includes/settings-schema.php:1507
+msgid "Link hover color"
+msgstr ""
+
+#: includes/settings-schema.php:1511
+msgid "Color of a link under the pointer or with keyboard focus. Used in light and dark mode."
+msgstr ""
+
+#: includes/settings-schema.php:1517
+msgid "Visited link color"
+msgstr ""
+
+#: includes/settings-schema.php:1521
+msgid "Color of links the visitor already followed. Used in light and dark mode."
+msgstr ""
+
+#: includes/settings-schema.php:1527
+msgid "Accent color"
+msgstr ""
+
+#: includes/settings-schema.php:1531
+msgid "Used for links and the Transparent side line. Card, Boxed, Dark and color themes use their own colors instead. Leave empty to inherit your theme colors."
+msgstr ""
+
+#: includes/settings-schema.php:1537
+msgid "Number color"
+msgstr ""
+
+#: includes/settings-schema.php:1541
+msgid "Used for list numbers. A color theme uses its own number color instead. Without a color theme, leave empty to inherit the text color."
+msgstr ""
+
+#: includes/settings-schema.php:1547
+msgid "Maximum width (px)"
+msgstr ""
+
+#: includes/settings-schema.php:1554
+msgid "Limit Automatic width. Floated boxes use the smaller of 40% and this limit on tablets and desktops. On phones, this limit remains after the float is removed. 0 sets no limit. Full width and Custom use their Width settings instead."
+msgstr ""
+
+#: includes/settings-schema.php:1560
+msgid "Switching from another plugin"
+msgstr ""
+
+#: includes/settings-schema.php:1568
+msgid "Support old shortcodes"
+msgstr ""
+
+#: includes/settings-schema.php:1572
+msgid "Make the shortcodes toc, ez-toc, lwptoc and joli-toc, and the Joli block, show this table of contents. A shortcode or block another active plugin already owns is left alone."
+msgstr ""
+
+#: includes/settings-schema.php:1578
+msgid "Content filter priority"
+msgstr ""
+
+#: includes/settings-schema.php:1585
+msgid "When the list is built. It must run after blocks and shortcodes (12 or later). Raise it only if a plugin adds headings after this one."
+msgstr ""
+
+#: includes/settings-schema.php:1591
+msgid "Read headings from page builder output"
+msgstr ""
+
+#: includes/settings-schema.php:1596
+msgid "Turn off if a builder page shows a duplicate or wrong list."
+msgstr ""
+
+#: includes/settings-schema.php:1602
+msgid "Structured data"
+msgstr ""
+
+#: includes/settings-schema.php:1606
+msgid "Adds structured data (JSON-LD) that describes the table of contents links to search engines."
+msgstr ""
+
+#: includes/settings-schema.php:1612
+msgid "Search result snippet text"
+msgstr ""
+
+#: includes/settings-schema.php:1615
+msgid "Allow all text"
+msgstr ""
+
+#: includes/settings-schema.php:1616
+msgid "Exclude the table of contents"
+msgstr ""
+
+#: includes/settings-schema.php:1617
+msgid "Exclude the table of contents and labels"
+msgstr ""
+
+#: includes/settings-schema.php:1622
+msgid "Adds data-nosnippet so search engines do not use the selected table of contents text in a result snippet."
+msgstr ""
+
+#: includes/settings-schema.php:1628
+msgid "Wrap the list in noindex comments"
+msgstr ""
+
+#: includes/settings-schema.php:1632
+msgid "Adds <!--noindex--> comments, which Yandex reads, around the table of contents."
+msgstr ""
+
+#: includes/settings-schema.php:1638
+msgid "Your data"
+msgstr ""
+
+#: includes/settings-schema.php:1646
+msgid "Count link clicks"
+msgstr ""
+
+#: includes/settings-schema.php:1651
+msgid "When on, this plugin counts link clicks on pages that show a table of contents in the content. It stores only the page, the heading, a click count and the day of the last click on your own site. Sitemap links and pages with only a sidebar widget are not counted. Nothing is sent to any other site. Turning it off stops counting; Clear counts removes the numbers. On a page cached longer than about 12 hours, visitor clicks may not be counted until the cache refreshes."
+msgstr ""
+
+#: includes/settings-schema.php:1657
+msgid "Click counts"
+msgstr ""
+
+#: includes/settings-schema.php:1664
+msgid "Shows the 50 most clicked headings stored on this site."
+msgstr ""
+
+#: includes/settings-schema.php:1670
+msgid "Delete my data when the plugin is deleted"
+msgstr ""
+
+#: includes/settings-schema.php:1674
+msgid "Off: deleting the plugin keeps your settings, per-post choices, and click counts, so a reinstall picks up where you left off. On: deleting the plugin removes them."
+msgstr ""
+
+#: includes/settings-schema.php:1680
+msgid "Import and export"
+msgstr ""
+
+#: includes/settings-schema.php:1687
+msgid "Download this plugin settings as JSON, or preview and import a previous export."
+msgstr ""
+
+#: includes/settings-schema.php:1693
+msgid "Migrate settings"
+msgstr ""
+
+#: includes/settings-schema.php:1700
+msgid "Preview and migrate compatible saved settings from Easy Table of Contents, LuckyWP Table of Contents or Joli Table Of Contents."
+msgstr ""
+
+#: blocks/table-of-contents/block.json
+msgctxt "block title"
+msgid "Table of Contents"
+msgstr ""
+
+#: blocks/table-of-contents/block.json
+msgctxt "block description"
+msgid "A table of contents built from the headings of this post."
+msgstr ""
+
+#: blocks/table-of-contents/block.json
+msgctxt "block keyword"
+msgid "toc"
+msgstr ""
+
+#: blocks/table-of-contents/block.json
+msgctxt "block keyword"
+msgid "table of contents"
+msgstr ""
+
+#: blocks/table-of-contents/block.json
+msgctxt "block keyword"
+msgid "contents"
+msgstr ""
+
+#: blocks/table-of-contents/block.json
+msgctxt "block keyword"
+msgid "headings"
+msgstr ""
+
+#: blocks/table-of-contents/block.json
+msgctxt "block keyword"
+msgid "index"
+msgstr ""
+
+#: blocks/table-of-contents/index.js
+msgid "Anchor"
+msgstr ""
+
+#: includes/settings-schema.php
+msgid "Measure jump offset from element"
+msgstr ""
+
+#: includes/settings-schema.php
+msgid "Optional element id or class, such as #site-header or .sticky-header. Its visible bottom edge sets the jump offset."
+msgstr ""
+
+#: includes/settings-schema.php
+msgid "Add Back to contents after divider blocks"
+msgstr ""
+
+#: includes/settings-schema.php
+msgid "Adds a link after each core Separator block."
+msgstr ""
+
+#: includes/settings-schema.php
+msgid "List item spacing (px)"
+msgstr ""
+
+#: includes/settings-schema.php
+msgid "Zero keeps the current spacing."
+msgstr ""
+
+#: includes/settings-schema.php
+msgid "Line height (percent)"
+msgstr ""
+
+#: includes/settings-schema.php
+msgid "Zero follows the theme. Other values run from 100 to 250."
+msgstr ""
+
+#: includes/settings-schema.php
+msgid "Show the Show and Hide text"
+msgstr ""
+
+#: includes/settings-schema.php
+msgid "Displays the editable toggle label next to the title. It remains available to screen readers when this is off."
+msgstr ""
+
+#: includes/settings-schema.php
+msgid "Show more text"
+msgstr ""
+
+#: includes/settings-schema.php
+msgid "Leave empty to use Show more."
+msgstr ""
+
+#: includes/settings-schema.php
+msgid "Show less text"
+msgstr ""
+
+#: includes/settings-schema.php
+msgid "Leave empty to use \"Show less\". With plugin CSS off, an empty field keeps one label."
+msgstr ""
+
+#: includes/settings-schema.php
+msgid "Title alignment"
+msgstr ""
+
+#: includes/settings-schema.php
+msgid "Current alignment"
+msgstr ""
+
+#: includes/settings-schema.php
+msgid "Leave unchanged to use the alignment supplied by the selected style."
+msgstr ""
+
+#: includes/settings-schema.php
+msgid "Border width (px)"
+msgstr ""
+
+#: includes/settings-schema.php
+msgid "Zero keeps the border width set by the selected style."
+msgstr ""
+
+#: includes/settings-schema.php
+msgid "Border radius (px)"
+msgstr ""
+
+#: includes/settings-schema.php
+msgid "Zero keeps the radius set by the selected style."
+msgstr ""
+
+#: includes/settings-schema.php
+msgid "Title background color"
+msgstr ""
+
+#: includes/settings-schema.php
+msgid "Leave empty to keep the title background transparent."
+msgstr ""
+
+#: includes/settings-schema.php
+msgid "Bullet color"
+msgstr ""
+
+#: includes/settings-schema.php
+msgid "Leave empty to keep the current bullet color."
+msgstr ""
+
+#: includes/settings-schema.php
+msgid "Gradient start color"
+msgstr ""
+
+#: includes/settings-schema.php
+msgid "Set both gradient colors to replace the current background."
+msgstr ""
+
+#: includes/settings-schema.php
+msgid "Gradient end color"
+msgstr ""
+
+#: includes/settings-schema.php
+msgid "Convert table of contents blocks"
+msgstr ""
+
+#: includes/settings-schema.php
+msgid "Choose posts, preview the exact block changes, and convert only after confirmation."
+msgstr ""
+
+#: includes/class-jiggly-toc-block-migration.php
+msgid "You are not allowed to convert table of contents blocks."
+msgstr ""
+
+#: includes/class-jiggly-toc-block-migration.php
+msgid "No post is changed until you select it, preview the conversion, and confirm. Up to 50 posts are handled in one batch. WordPress keeps a revision when revisions are enabled and supported."
+msgstr ""
+
+#: includes/class-jiggly-toc-block-migration.php
+msgid "The conversion preview could not be stored. No posts were changed."
+msgstr ""
+
+#. translators: 1: posts converted, 2: posts changed since the preview, 3: posts skipped to protect filtered markup, 4: backup or write failures.
+#: includes/class-jiggly-toc-block-migration.php
+msgid "Converted: %1$d. Changed since preview: %2$d. Skipped to protect filtered markup: %3$d. Backup or post write failures: %4$d."
+msgstr ""
+
+#: includes/class-jiggly-toc-block-migration.php
+msgid "Before"
+msgstr ""
+
+#: includes/class-jiggly-toc-block-migration.php
+msgid "After"
+msgstr ""
+
+#: includes/class-jiggly-toc-block-migration.php
+msgid "Convert previewed posts"
+msgstr ""
+
+#: includes/class-jiggly-toc-block-migration.php
+msgid "Preview selected conversions"
+msgstr ""
+
+#: includes/class-jiggly-toc-block-migration.php
+msgid "No compatible blocks were found in this batch."
+msgstr ""
+
+#: includes/class-jiggly-toc-block-migration.php
+msgid "Undo converted posts"
+msgstr ""
+
+#: includes/class-jiggly-toc-block-migration.php
+msgid "Undo restores the exact prior content and skips any post edited after conversion."
+msgstr ""
+
+#: includes/class-jiggly-toc-block-migration.php
+msgid "Undo selected posts"
+msgstr ""
+
+#: includes/class-jiggly-toc-block-migration.php
+msgid "(edited after conversion)"
+msgstr ""
+
+#: includes/class-jiggly-toc-block-migration.php
+msgid "First batch"
+msgstr ""
+
+#: includes/class-jiggly-toc-block-migration.php
+msgid "Next batch"
+msgstr ""
+
+#: includes/class-jiggly-toc-block-migration.php
+msgid "Discard selected unavailable backups"
+msgstr ""
+
+#: includes/class-jiggly-toc-block-migration.php
+msgid "Previous undo batch"
+msgstr ""
+
+#: includes/class-jiggly-toc-block-migration.php
+msgid "Next undo batch"
+msgstr ""
+
+#: includes/settings-schema.php
+msgid "Include Ultimate Blocks Content Toggle titles"
+msgstr ""
+
+#: includes/settings-schema.php
+msgid "Adds panel titles as level 3 entries. Leave this off to preserve the current output."
+msgstr ""

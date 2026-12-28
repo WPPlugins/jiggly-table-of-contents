@@ -1,0 +1,2098 @@
+/* Jiggly kit admin screen layout (1.4.2 Share Buttons pattern, generic). */
+
+.jiggly-admin {
+	max-width: 1180px;
+}
+
+.jiggly-advanced-header {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	margin: 12px 0 16px;
+}
+
+.jiggly-advanced-header h1 {
+	margin: 0;
+	padding: 0;
+}
+
+.jiggly-mode-switch,
+.jiggly-overview-switch {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 6px 12px;
+	border: 1px solid #c3c4c7;
+	border-radius: 6px;
+	background: #fff;
+	color: #1d2327;
+	text-decoration: none;
+	font-weight: 500;
+}
+
+.jiggly-mode-switch:hover,
+.jiggly-mode-switch:focus-visible,
+.jiggly-overview-switch:hover,
+.jiggly-overview-switch:focus-visible {
+	border-color: #2271b1;
+	color: #2271b1;
+	outline: 2px solid transparent;
+}
+
+.jiggly-mode-switch:focus-visible,
+.jiggly-overview-switch:focus-visible {
+	box-shadow: 0 0 0 2px #2271b1;
+}
+
+/* One white rounded window containing rail + body. */
+.jiggly-window {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	margin: 12px 0 0;
+	border: 1px solid #c3c4c7;
+	border-radius: 16px;
+	overflow: clip;
+	background: #fff;
+	color: #1d2327;
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.jiggly-rail {
+	background: #f3f4f7;
+	padding: 12px;
+}
+
+.jiggly-body {
+	min-width: 0;
+	padding: 16px;
+}
+
+.jiggly-rail .nav-tab-wrapper {
+	display: flex;
+	flex-wrap: nowrap;
+	gap: 4px;
+	align-items: stretch;
+	overflow-x: auto;
+	padding: 0;
+	margin: 0;
+	border-bottom: 0;
+}
+
+.jiggly-nav-item {
+	float: none;
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	flex: none;
+	margin: 0;
+	padding: 8px 12px;
+	border: 0;
+	border-radius: 8px;
+	background: transparent;
+	color: #1d2327;
+	text-decoration: none;
+	font-weight: 500;
+}
+
+.jiggly-nav-item:hover {
+	background: #fff;
+	color: #1d2327;
+}
+
+.jiggly-nav-item:focus-visible {
+	outline: 3px solid #2271b1;
+	outline-offset: 1px;
+}
+
+.jiggly-nav-item.nav-tab-active,
+.jiggly-nav-item.is-active {
+	background: #2271b1;
+	color: #fff;
+}
+
+.jiggly-nav-icon {
+	flex: none;
+	width: 20px;
+	height: 20px;
+	color: #50575e;
+}
+
+.jiggly-nav-item.nav-tab-active .jiggly-nav-icon,
+.jiggly-nav-item.is-active .jiggly-nav-icon {
+	color: #fff;
+}
+
+.jiggly-nav-text {
+	display: flex;
+	flex-direction: column;
+	gap: 1px;
+	line-height: 1.25;
+	min-width: 0;
+}
+
+.jiggly-nav-name {
+	font-weight: 600;
+	font-size: 13px;
+}
+
+.jiggly-nav-desc {
+	display: none;
+	font-size: 11px;
+	color: #50575e;
+}
+
+.jiggly-nav-item.nav-tab-active .jiggly-nav-desc,
+.jiggly-nav-item.is-active .jiggly-nav-desc {
+	color: #fff;
+}
+
+@media (min-width: 960px) {
+	.jiggly-window {
+		grid-template-columns: 230px minmax(0, 1fr);
+	}
+	.jiggly-rail {
+		border-right: 1px solid #c3c4c7;
+	}
+	.jiggly-rail .nav-tab-wrapper {
+		flex-direction: column;
+		overflow-x: visible;
+	}
+	.jiggly-nav-item {
+		width: 100%;
+		box-sizing: border-box;
+		align-items: flex-start;
+		padding: 10px 12px;
+		/* Core .nav-tab is nowrap; in the vertical rail that clipped long descriptions at 1280. */
+		white-space: normal;
+	}
+	.jiggly-nav-desc {
+		display: block;
+		overflow-wrap: anywhere;
+	}
+	.jiggly-body {
+		padding: 20px;
+	}
+}
+
+/* Form layout with optional aside card. */
+.jiggly-admin-form {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: 16px;
+}
+
+.jiggly-form-main {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	min-width: 0;
+}
+
+.jiggly-aside-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 10px;
+	padding: 16px 20px;
+	margin-bottom: 0;
+}
+
+.jiggly-aside-card .jiggly-panel-title {
+	margin: 0 0 10px;
+}
+
+@media (min-width: 1100px) {
+	.jiggly-admin-form {
+		grid-template-columns: minmax(0, 1fr) 340px;
+		align-items: start;
+	}
+	.jiggly-form-main {
+		grid-column: 1;
+		grid-row: 1;
+	}
+	.jiggly-aside-card {
+		grid-column: 2;
+		grid-row: 1;
+		position: sticky;
+		top: 46px;
+	}
+	.jiggly-savebar {
+		grid-column: 1 / -1;
+	}
+}
+
+/* Cards / panels. */
+.jiggly-panel,
+.jiggly-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 10px;
+	margin-bottom: 16px;
+}
+
+.jiggly-form-main .jiggly-panel {
+	margin-bottom: 0;
+}
+
+.jiggly-panel-head {
+	padding: 14px 18px;
+	border-bottom: 1px solid #e5e5e5;
+}
+
+.jiggly-panel-title-row {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.jiggly-panel-title {
+	margin: 0;
+	font-size: 15px;
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.jiggly-panel-help {
+	margin: 4px 0 0;
+	font-size: 13px;
+	color: #50575e;
+}
+
+.jiggly-panel-body {
+	padding: 16px 18px;
+}
+
+.jiggly-license-connection-report {
+	scroll-margin-top: 64px;
+}
+
+.jiggly-panel-body[hidden] {
+	display: none;
+}
+
+/* Collapsible card header button. */
+.jiggly-collapsible .jiggly-panel-head {
+	padding: 0;
+	border-bottom: 0;
+}
+
+.jiggly-collapsible .jiggly-panel-body {
+	padding-top: 4px;
+}
+
+.jiggly-collapsible .jiggly-panel-help {
+	margin: 0 0 12px;
+}
+
+.jiggly-panel-toggle {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	width: 100%;
+	padding: 14px 18px;
+	border: 0;
+	border-radius: 10px;
+	background: transparent;
+	color: #1d2327;
+	font-size: 15px;
+	font-weight: 600;
+	text-align: left;
+	cursor: pointer;
+}
+
+.jiggly-panel-toggle:focus-visible {
+	outline: 2px solid #2271b1;
+	outline-offset: -2px;
+}
+
+.jiggly-panel-toggle-text {
+	flex: 1 1 auto;
+}
+
+.jiggly-chevron {
+	display: inline-flex;
+	color: #50575e;
+	transition: transform 0.15s ease;
+}
+
+.jiggly-panel-toggle[aria-expanded="true"] .jiggly-chevron {
+	transform: rotate(180deg);
+}
+
+.jiggly-state-pill {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 999px;
+	font-size: 11px;
+	font-weight: 600;
+	text-transform: uppercase;
+}
+
+.jiggly-on {
+	background: #edfaef;
+	color: #116329;
+	border: 1px solid #68de7c;
+}
+
+.jiggly-off {
+	background: #f0f0f1;
+	color: #50575e;
+	border: 1px solid #c3c4c7;
+}
+
+/* Rows. */
+.jiggly-row {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 6px 20px;
+	padding: 14px 0;
+	border-bottom: 1px solid #f0f0f1;
+}
+
+.jiggly-row:last-child {
+	border-bottom: 0;
+	padding-bottom: 0;
+}
+
+.jiggly-row:first-child {
+	padding-top: 0;
+}
+
+.jiggly-row-label {
+	min-width: 0;
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	padding-top: 4px;
+}
+
+.jiggly-label-text {
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.jiggly-control {
+	min-width: 0;
+}
+
+.jiggly-control input[type="text"],
+.jiggly-control input[type="url"],
+.jiggly-control input[type="email"],
+.jiggly-control textarea,
+.jiggly-control select {
+	max-width: 100%;
+	box-sizing: border-box;
+}
+
+@media (min-width: 720px) {
+	.jiggly-row {
+		grid-template-columns: 220px minmax(0, 1fr);
+		align-items: start;
+	}
+	.jiggly-row-multi,
+	.jiggly-row-custom,
+	.jiggly-row-full {
+		grid-template-columns: 1fr;
+	}
+}
+
+.jiggly-help {
+	margin: 6px 0 0;
+	font-size: 12.5px;
+	color: #50575e;
+}
+
+/* A row whose "requires" is unmet. Text keeps full contrast (WCAG 2.1 AA 1.4.3); the state is shown by the
+   "Has no effect until..." note in the row and by this edge and tint, never by fading the text. */
+.jiggly-greyed {
+	border-left: 3px solid #c3c4c7;
+	padding-left: 9px;
+	background: rgba(0, 0, 0, 0.03);
+}
+
+.jiggly-requires {
+	color: #8a2424;
+}
+
+.jiggly-requires[hidden] {
+	display: none;
+}
+
+.jiggly-pro-badge {
+	display: inline-block;
+	margin-left: 6px;
+	padding: 1px 6px;
+	border-radius: 3px;
+	background: #2271b1;
+	color: #fff;
+	font-size: 11px;
+	font-weight: 600;
+	vertical-align: middle;
+}
+
+.jiggly-multi {
+	display: inline-block;
+	margin-right: 12px;
+	margin-bottom: 4px;
+}
+
+/* Switch-style checkbox. */
+.jiggly-switch {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	cursor: pointer;
+}
+
+.jiggly-switch.is-disabled {
+	cursor: not-allowed;
+	opacity: 0.6;
+}
+
+.jiggly-switch-input {
+	position: absolute;
+	opacity: 0;
+	width: 1px;
+	height: 1px;
+	margin: 0;
+}
+
+.jiggly-switch-track {
+	position: relative;
+	display: inline-block;
+	width: 40px;
+	height: 22px;
+	border-radius: 999px;
+	background: #8c8f94;
+	transition: background-color 0.15s ease;
+}
+
+.jiggly-switch-thumb {
+	position: absolute;
+	top: 3px;
+	left: 3px;
+	width: 16px;
+	height: 16px;
+	border-radius: 50%;
+	background: #fff;
+	transition: transform 0.15s ease;
+}
+
+.jiggly-switch-input:checked + .jiggly-switch-track {
+	background: #2271b1;
+}
+
+.jiggly-switch-input:checked + .jiggly-switch-track .jiggly-switch-thumb {
+	transform: translateX(18px);
+}
+
+.jiggly-switch-input:focus-visible + .jiggly-switch-track {
+	outline: 2px solid #2271b1;
+	outline-offset: 2px;
+}
+
+/* Sticky Save bar. */
+.jiggly-savebar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: flex-end;
+	gap: 12px;
+	margin: 4px -20px -20px;
+	padding: 12px 20px;
+	border-top: 1px solid #c3c4c7;
+	background: #fff;
+	grid-column: 1 / -1;
+}
+
+.jiggly-unsaved {
+	display: none;
+	color: #996800;
+	font-weight: 600;
+}
+
+.jiggly-admin-form.is-dirty .jiggly-unsaved,
+.jiggly-savebar.is-dirty .jiggly-unsaved {
+	display: inline;
+}
+
+.jiggly-admin-form.is-dirty .jiggly-savebar,
+.jiggly-savebar.is-dirty {
+	position: sticky;
+	bottom: 0;
+	z-index: 30;
+	box-shadow: 0 -4px 14px rgba(0, 0, 0, 0.12);
+}
+
+/* Info icon and popover. */
+.jiggly-info-wrap {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+}
+
+.jiggly-info {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	flex: none;
+	width: 20px;
+	height: 20px;
+	padding: 0;
+	margin: 0;
+	border: 1px solid #c3c4c7;
+	border-radius: 50%;
+	background: transparent;
+	color: #2271b1;
+	cursor: pointer;
+	font: inherit;
+	line-height: 1;
+}
+
+.jiggly-info svg {
+	width: 14px;
+	height: 14px;
+	display: block;
+}
+
+.jiggly-info:hover {
+	border-color: #2271b1;
+	background: #f0f6fc;
+	color: #2271b1;
+}
+
+.jiggly-info:focus-visible {
+	outline: 3px solid #2271b1;
+	outline-offset: 2px;
+}
+
+.jiggly-info-pop {
+	box-sizing: border-box;
+	position: fixed;
+	z-index: 100100;
+	padding: 12px 14px;
+	border: 1px solid #c3c4c7;
+	border-radius: 6px;
+	background: #fff;
+	color: #1d2327;
+	box-shadow: 0 6px 20px rgba(0, 0, 0, 0.14);
+	font-size: 13px;
+	line-height: 1.45;
+}
+
+.jiggly-info-pop[hidden] {
+	display: none;
+}
+
+.jiggly-info-title {
+	display: block;
+	margin-bottom: 4px;
+	font-size: 13px;
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.jiggly-info-text {
+	display: block;
+	color: #3c434a;
+}
+
+.jiggly-illus {
+	display: block;
+	max-width: 100%;
+	height: auto;
+	margin-top: 8px;
+}
+
+/* Accessible confirm dialog. */
+dialog.jiggly-confirm {
+	box-sizing: border-box;
+	max-width: 420px;
+	width: calc(100% - 32px);
+	padding: 20px 22px;
+	border: 1px solid #c3c4c7;
+	border-radius: 8px;
+	background: #fff;
+	color: #1d2327;
+	box-shadow: 0 12px 32px rgba(0, 0, 0, 0.22);
+}
+
+dialog.jiggly-confirm::backdrop {
+	background: rgba(0, 0, 0, 0.45);
+}
+
+.jiggly-confirm-title {
+	margin: 0 0 8px;
+	font-size: 16px;
+}
+
+.jiggly-confirm-message {
+	margin: 0 0 18px;
+	font-size: 13.5px;
+	color: #3c434a;
+}
+
+.jiggly-confirm-actions {
+	display: flex;
+	justify-content: flex-end;
+	gap: 8px;
+}
+
+.jiggly-confirm-btn {
+	padding: 6px 14px;
+	border-radius: 4px;
+	border: 1px solid #8c8f94;
+	background: #f6f7f7;
+	color: #1d2327;
+	font-size: 13px;
+	font-weight: 500;
+	cursor: pointer;
+}
+
+.jiggly-confirm-btn:focus-visible {
+	outline: 2px solid #2271b1;
+	outline-offset: 2px;
+}
+
+.jiggly-confirm-danger {
+	border-color: #b32d2e;
+	background: #b32d2e;
+	color: #fff;
+}
+
+/* Video panel. */
+.jiggly-video {
+	margin: 12px 0;
+	padding: 12px 16px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 6px;
+}
+
+.jiggly-video summary {
+	cursor: pointer;
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.jiggly-footer {
+	margin: 18px 0 0;
+	font-size: 12.5px;
+	color: #50575e;
+}
+
+
+/* ==========================================================================
+   Easy mode declarative cards & header status chip (kit-core 1.3.0)
+   ========================================================================== */
+
+:root {
+	--jiggly-accent: #2271b1;
+	--jiggly-surface: #ffffff;
+	--jiggly-surface-alt: #f6f7f7;
+	--jiggly-border: #dcdcde;
+	--jiggly-text: #1d2327;
+	--jiggly-muted: #50575e;
+	--jiggly-on: #00a32a;
+	--jiggly-off: #787c82;
+	--jiggly-warn: #dba617;
+	--jiggly-danger: #d63638;
+	--jiggly-space-xs: 6px;
+	--jiggly-space-sm: 12px;
+	--jiggly-space-md: 18px;
+	--jiggly-space-lg: 24px;
+	--jiggly-radius: 6px;
+}
+
+[dir="rtl"] .jiggly-mode-switch-icon {
+	transform: scaleX(-1);
+}
+
+.jiggly-status-chip,
+.jiggly-status-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--jiggly-space-xs);
+	padding-block: 4px;
+	padding-inline: 10px;
+	border-radius: 999px;
+	border: 1px solid var(--jiggly-border);
+	background: var(--jiggly-surface);
+	color: var(--jiggly-text);
+	font-size: 13px;
+	font-weight: 600;
+	line-height: 1.4;
+}
+
+.jiggly-status-dot {
+	inline-size: 10px;
+	block-size: 10px;
+	border-radius: 50%;
+	background: var(--jiggly-off);
+	flex-shrink: 0;
+}
+
+.jiggly-status-on .jiggly-status-dot {
+	background: var(--jiggly-on);
+}
+
+.jiggly-status-warn .jiggly-status-dot {
+	background: var(--jiggly-warn);
+}
+
+.jiggly-easy-declarative {
+	display: flex;
+	flex-direction: column;
+	gap: var(--jiggly-space-md);
+	max-inline-size: 100%;
+	box-sizing: border-box;
+}
+
+.jiggly-easy-intro h2 {
+	margin-block: 0 var(--jiggly-space-xs);
+	text-align: start;
+}
+
+.jiggly-easy-intro p {
+	margin-block: 0;
+	color: var(--jiggly-muted);
+	text-align: start;
+}
+
+.jiggly-easy-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: var(--jiggly-space-md);
+}
+
+.jiggly-card {
+	background: var(--jiggly-surface);
+	border: 1px solid var(--jiggly-border);
+	border-radius: var(--jiggly-radius);
+	padding: var(--jiggly-space-md);
+	box-sizing: border-box;
+	max-inline-size: 100%;
+	text-align: start;
+}
+
+/* Cache guidance shown once after a settings save when manual clearing is needed. */
+.jiggly-cache-dialog {
+	inline-size: min(560px, calc(100% - 32px));
+	max-inline-size: 560px;
+	padding: 0;
+	border: 0;
+	background: transparent;
+	color: var(--jiggly-text, #1d2327);
+}
+
+.jiggly-cache-dialog::backdrop {
+	background: rgba(0, 0, 0, 0.55);
+}
+
+.jiggly-cache-dialog[open].is-fallback {
+	position: fixed;
+	inset: 0;
+	z-index: 100000;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	inline-size: 100%;
+	max-inline-size: none;
+	block-size: 100%;
+	background: rgba(0, 0, 0, 0.55);
+}
+
+.jiggly-cache-dialog-card {
+	inline-size: 100%;
+	max-inline-size: 560px;
+	background: var(--jiggly-surface, #ffffff);
+	border-color: var(--jiggly-border, #dcdcde);
+	box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+}
+
+.jiggly-cache-dialog-card h2 {
+	margin-block: 0 var(--jiggly-space-sm, 12px);
+	color: var(--jiggly-text, #1d2327);
+	font-size: 22px;
+	line-height: 1.3;
+}
+
+.jiggly-cache-dialog-cleared {
+	margin-block: 0 var(--jiggly-space-sm, 12px);
+	font-weight: 600;
+}
+
+.jiggly-cache-dialog-steps {
+	margin-block: 0 var(--jiggly-space-md, 18px);
+	padding-inline-start: 24px;
+}
+
+.jiggly-cache-dialog-steps li + li {
+	margin-block-start: var(--jiggly-space-sm, 12px);
+}
+
+.jiggly-cache-dialog-actions {
+	display: flex;
+	justify-content: flex-end;
+}
+
+.jiggly-cache-dialog .button:focus-visible {
+	outline: 3px solid var(--jiggly-accent, #2271b1);
+	outline-offset: 2px;
+}
+
+.jiggly-card.is-pro-locked .jiggly-card-body {
+	opacity: 0.75;
+}
+
+.jiggly-card-head {
+	margin-block-end: var(--jiggly-space-sm);
+}
+
+.jiggly-card-title-row {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: var(--jiggly-space-xs);
+}
+
+.jiggly-card-num {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-inline-size: 24px;
+	min-block-size: 24px;
+	padding-inline: 6px;
+	border-radius: 999px;
+	background: var(--jiggly-accent);
+	color: #ffffff;
+	font-size: 12px;
+	font-weight: 700;
+}
+
+.jiggly-card-title {
+	margin: 0;
+	font-size: 16px;
+	line-height: 1.4;
+}
+
+.jiggly-card-help {
+	margin-block: var(--jiggly-space-xs) 0;
+	color: var(--jiggly-muted);
+	font-size: 13px;
+}
+
+.jiggly-pro-chip {
+	margin-inline-start: auto;
+	padding-block: 2px;
+	padding-inline: 8px;
+	border-radius: 999px;
+	background: var(--jiggly-surface-alt);
+	border: 1px solid var(--jiggly-border);
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.jiggly-status-row {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--jiggly-space-sm);
+	margin-block-end: var(--jiggly-space-xs);
+}
+
+.jiggly-toggle-list {
+	display: flex;
+	flex-direction: column;
+	gap: var(--jiggly-space-sm);
+}
+
+.jiggly-toggle-row {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--jiggly-space-sm);
+	min-block-size: 24px;
+}
+
+.jiggly-toggle-label {
+	font-weight: 600;
+}
+
+.jiggly-toggle-help {
+	margin-block: 2px 0;
+	color: var(--jiggly-muted);
+	font-size: 13px;
+}
+
+.jiggly-choice-fieldset {
+	border: 0;
+	margin: 0;
+	padding: 0;
+}
+
+.jiggly-choice-grid {
+	display: grid;
+	grid-template-columns: repeat(var(--jiggly-choice-cols, 3), minmax(0, 1fr));
+	gap: var(--jiggly-space-sm);
+}
+
+.jiggly-choice-tile {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: var(--jiggly-space-xs);
+	min-block-size: 44px;
+	min-inline-size: 24px;
+	padding: var(--jiggly-space-sm);
+	border: 1px solid var(--jiggly-border);
+	border-radius: var(--jiggly-radius);
+	background: var(--jiggly-surface);
+	cursor: pointer;
+	transition: border-color 0.15s ease, background-color 0.15s ease;
+	text-align: center;
+}
+
+.jiggly-choice-tile.is-selected,
+.jiggly-choice-tile:has(.jiggly-choice-input:checked) {
+	border-color: var(--jiggly-accent);
+	background: var(--jiggly-surface-alt);
+}
+
+.jiggly-choice-input {
+	position: absolute;
+	opacity: 0;
+	inline-size: 24px;
+	block-size: 24px;
+	margin: 0;
+}
+
+.jiggly-choice-tile:has(.jiggly-choice-input:focus-visible),
+.jiggly-card .button:focus-visible,
+.jiggly-card a:focus-visible {
+	outline: 3px solid var(--jiggly-accent);
+	outline-offset: 2px;
+}
+
+.jiggly-choice-thumb {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-block-size: 24px;
+}
+
+.jiggly-choice-check {
+	display: none;
+	position: absolute;
+	inset-block-start: 6px;
+	inset-inline-end: 6px;
+	color: var(--jiggly-accent);
+}
+
+.jiggly-choice-tile.is-selected .jiggly-choice-check,
+.jiggly-choice-tile:has(.jiggly-choice-input:checked) .jiggly-choice-check {
+	display: inline-flex;
+}
+
+.jiggly-swatch-group {
+	display: inline-flex;
+	gap: 4px;
+}
+
+.jiggly-swatch-dot {
+	inline-size: 18px;
+	block-size: 18px;
+	border-radius: 50%;
+	border: 1px solid var(--jiggly-border);
+}
+
+.jiggly-action-form {
+	display: inline-block;
+	margin: 0;
+}
+
+.jiggly-button-danger {
+	color: var(--jiggly-danger);
+	border-color: var(--jiggly-danger);
+}
+
+.jiggly-progress {
+	inline-size: 100%;
+	block-size: 10px;
+	margin-block-start: var(--jiggly-space-sm);
+	border-radius: 999px;
+	background: var(--jiggly-surface-alt);
+	overflow: hidden;
+}
+
+.jiggly-progress-bar {
+	block-size: 100%;
+	inline-size: 0%;
+	background: var(--jiggly-accent);
+	transition: inline-size 0.2s ease;
+}
+
+.jiggly-progress.is-indeterminate .jiggly-progress-bar {
+	inline-size: 35%;
+	animation: jiggly-progress-slide 1.2s ease-in-out infinite;
+}
+
+@keyframes jiggly-progress-slide {
+	0% {
+		margin-inline-start: 0%;
+	}
+	50% {
+		margin-inline-start: 65%;
+	}
+	100% {
+		margin-inline-start: 0%;
+	}
+}
+
+.jiggly-progress-text,
+.jiggly-action-result {
+	margin-block-start: var(--jiggly-space-sm);
+	margin-block-end: 0;
+}
+
+.jiggly-action-result.is-error {
+	color: var(--jiggly-danger);
+}
+
+.jiggly-stat-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+	gap: var(--jiggly-space-sm);
+}
+
+.jiggly-stat-item {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	padding: var(--jiggly-space-sm);
+	background: var(--jiggly-surface-alt);
+	border-radius: var(--jiggly-radius);
+}
+
+.jiggly-stat-value {
+	font-size: 20px;
+	font-weight: 700;
+}
+
+.jiggly-stat-label {
+	font-size: 13px;
+	color: var(--jiggly-muted);
+}
+
+.jiggly-easy-form-card,
+.jiggly-form-fields {
+	display: flex;
+	flex-direction: column;
+	gap: var(--jiggly-space-sm);
+}
+
+.jiggly-form-field label {
+	display: block;
+	margin-block-end: 4px;
+	font-weight: 600;
+}
+
+.jiggly-form-field input[type="text"],
+.jiggly-form-field input[type="file"] {
+	max-inline-size: 100%;
+}
+
+.jiggly-form-submit {
+	margin-block: var(--jiggly-space-xs) 0;
+}
+
+@media (max-width: 720px) {
+	.jiggly-rail .nav-tab-wrapper {
+		overflow-x: auto;
+		scrollbar-width: thin;
+		-webkit-mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 24px), transparent 100%);
+		mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 24px), transparent 100%);
+	}
+
+	.jiggly-easy-grid {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.jiggly-choice-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.jiggly-choice-tile,
+	.jiggly-card .button {
+		min-block-size: 44px;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.jiggly-choice-tile,
+	.jiggly-progress-bar {
+		transition: none;
+	}
+
+	.jiggly-progress.is-indeterminate .jiggly-progress-bar {
+		animation: none;
+		inline-size: 50%;
+	}
+}
+
+@media (forced-colors: active) {
+	.jiggly-card,
+	.jiggly-choice-tile,
+	.jiggly-status-chip,
+	.jiggly-status-badge {
+		border: 1px solid CanvasText;
+	}
+
+	.jiggly-status-dot {
+		background: Highlight;
+	}
+}
+
+/* ==========================================================================
+   Kit 1.4.0: Jiggly menu icon, video player stage, and Overview page
+   ========================================================================== */
+
+#adminmenu .toplevel_page_jiggly .wp-menu-image img {
+	width: 20px;
+	height: 20px;
+	padding: 7px 0;
+	opacity: 1;
+}
+
+#adminmenu .toplevel_page_jiggly:hover .wp-menu-image img,
+#adminmenu .toplevel_page_jiggly.current .wp-menu-image img,
+#adminmenu .toplevel_page_jiggly.wp-has-current-submenu .wp-menu-image img {
+	opacity: 1;
+}
+
+/* Video panel 16:9 stage and placeholder */
+.jiggly-video-stage {
+	position: relative;
+	aspect-ratio: 16 / 9;
+	max-inline-size: 560px;
+	margin-top: 10px;
+	border-radius: 12px;
+	overflow: hidden;
+	background: radial-gradient(circle at 25% 25%, #232a47 0%, #0f1220 75%);
+	border: 1px solid rgba(34, 211, 238, 0.25);
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+	color: #f8fafc;
+}
+
+.jiggly-video-stage .jiggly-video-play {
+	position: relative;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	inline-size: 100%;
+	block-size: 100%;
+	padding: 0;
+	border: 0;
+	background: transparent;
+	cursor: pointer;
+}
+
+.jiggly-video-stage .jiggly-video-poster {
+	inline-size: 100%;
+	block-size: 100%;
+	object-fit: cover;
+	display: block;
+}
+
+.jiggly-video-play-btn,
+.jiggly-video-glyph {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	inline-size: 64px;
+	block-size: 64px;
+	border-radius: 999px;
+	background: #ff7a1a;
+	color: #0f1220;
+	box-shadow: 0 0 0 6px rgba(255, 122, 26, 0.24), 0 8px 24px rgba(0, 0, 0, 0.45);
+	transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.jiggly-video-stage .jiggly-video-play .jiggly-video-play-btn {
+	position: absolute;
+	inset-block-start: 50%;
+	inset-inline-start: 50%;
+	transform: translate(-50%, -50%);
+}
+
+.jiggly-video-stage .jiggly-video-play:hover .jiggly-video-play-btn,
+.jiggly-video-stage .jiggly-video-play:focus-visible .jiggly-video-play-btn {
+	transform: translate(-50%, -50%) scale(1.06);
+	box-shadow: 0 0 0 8px rgba(34, 211, 238, 0.35), 0 10px 28px rgba(0, 0, 0, 0.55);
+}
+
+.jiggly-video-stage .jiggly-video-play:focus-visible {
+	outline: 3px solid #22d3ee;
+	outline-offset: -3px;
+}
+
+.jiggly-video-stage video {
+	inline-size: 100%;
+	block-size: 100%;
+	display: block;
+	background: #000;
+}
+
+.jiggly-video-stage.is-placeholder {
+	padding: 24px 20px;
+	box-sizing: border-box;
+	gap: 10px;
+}
+
+.jiggly-video-stage.is-placeholder .jiggly-video-glyph {
+	background: rgba(255, 122, 26, 0.18);
+	color: #ff7a1a;
+	border: 1px solid rgba(255, 122, 26, 0.45);
+	box-shadow: 0 0 24px rgba(255, 122, 26, 0.2);
+}
+
+.jiggly-video-stage .jiggly-video-title {
+	margin: 4px 0 0;
+	font-size: 16px;
+	font-weight: 700;
+	color: #f8fafc;
+}
+
+.jiggly-video-stage .jiggly-video-soon {
+	margin: 0;
+	font-size: 13.5px;
+	color: #22d3ee;
+	font-weight: 600;
+}
+
+/* Overview page (scoped under .jiggly-overview-page) */
+.jiggly-overview-page {
+	box-sizing: border-box;
+	max-inline-size: 1220px;
+	margin: 16px 20px 32px 0;
+	padding: 28px;
+	border-radius: 16px;
+	background: linear-gradient(160deg, #0f1220 0%, #151a2e 55%, #1a1f33 100%);
+	color: #cbd5e1;
+	border: 1px solid rgba(34, 211, 238, 0.22);
+	box-shadow: 0 18px 48px rgba(15, 18, 32, 0.35);
+}
+
+.jiggly-overview-page *,
+.jiggly-overview-page *::before,
+.jiggly-overview-page *::after {
+	box-sizing: border-box;
+}
+
+.jiggly-overview-page h1,
+.jiggly-overview-page h2,
+.jiggly-overview-page h3 {
+	color: #f8fafc;
+	margin-top: 0;
+}
+
+.jiggly-overview-hero {
+	display: grid;
+	grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+	gap: 28px;
+	align-items: start;
+	padding: 24px;
+	border-radius: 16px;
+	background: radial-gradient(circle at 80% 20%, rgba(229, 53, 200, 0.16) 0%, rgba(34, 211, 238, 0.1) 42%, rgba(15, 18, 32, 0.65) 100%);
+	border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.jiggly-overview-eyebrow {
+	margin: 0 0 8px;
+	font-size: 12.5px;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: #22d3ee;
+}
+
+.jiggly-overview-page h1 {
+	font-size: clamp(26px, 3vw, 34px);
+	line-height: 1.18;
+	margin-bottom: 12px;
+	font-weight: 700;
+}
+
+.jiggly-overview-headline {
+	margin: 0 0 10px;
+	font-size: 18px;
+	line-height: 1.4;
+	font-weight: 600;
+	color: #f8fafc;
+}
+
+.jiggly-overview-lead {
+	margin: 0 0 20px;
+	font-size: 14.5px;
+	line-height: 1.6;
+	color: #cbd5e1;
+}
+
+.jiggly-overview-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+}
+
+.jiggly-overview-page .jiggly-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-block-size: 44px;
+	padding: 10px 18px;
+	border-radius: 10px;
+	font-size: 14px;
+	font-weight: 700;
+	text-decoration: none;
+	transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.jiggly-overview-page .jiggly-btn-primary {
+	background: #ff7a1a;
+	color: #0f1220;
+	border: 1px solid #ff7a1a;
+	box-shadow: 0 4px 18px rgba(255, 122, 26, 0.35);
+}
+
+.jiggly-overview-page .jiggly-btn-primary:hover,
+.jiggly-overview-page .jiggly-btn-primary:focus-visible {
+	background: #ff8f3d;
+	color: #0f1220;
+	box-shadow: 0 6px 22px rgba(255, 122, 26, 0.5);
+}
+
+.jiggly-overview-page .jiggly-btn-secondary {
+	background: transparent;
+	color: #f8fafc;
+	border: 1px solid rgba(34, 211, 238, 0.55);
+}
+
+.jiggly-overview-page .jiggly-btn-secondary:hover,
+.jiggly-overview-page .jiggly-btn-secondary:focus-visible {
+	background: rgba(34, 211, 238, 0.14);
+	color: #ffffff;
+	border-color: #22d3ee;
+}
+
+.jiggly-overview-page .jiggly-btn:focus-visible {
+	outline: 3px solid #22d3ee;
+	outline-offset: 2px;
+}
+
+.jiggly-overview-hero-media {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	min-inline-size: 0;
+}
+
+.jiggly-overview-logo-wrap {
+	display: flex;
+	justify-content: center;
+}
+
+.jiggly-overview-logo {
+	display: block;
+	inline-size: 112px;
+	block-size: 112px;
+	border-radius: 24px;
+	filter: drop-shadow(0 0 22px rgba(229, 53, 200, 0.38)) drop-shadow(0 0 12px rgba(34, 211, 238, 0.25));
+}
+
+.jiggly-overview-page .jiggly-video {
+	margin: 0;
+	padding: 14px 16px;
+	border-radius: 16px;
+	background: rgba(15, 18, 32, 0.85);
+	border: 1px solid rgba(34, 211, 238, 0.3);
+	color: #cbd5e1;
+}
+
+.jiggly-overview-page .jiggly-video summary {
+	color: #f8fafc;
+}
+
+.jiggly-overview-page .jiggly-video .description {
+	color: #cbd5e1;
+	margin: 8px 0 0;
+}
+
+.jiggly-overview-page .jiggly-video-stage {
+	max-inline-size: 100%;
+}
+
+.jiggly-overview-section {
+	margin-top: 32px;
+}
+
+.jiggly-overview-section h2 {
+	font-size: 22px;
+	margin-bottom: 10px;
+}
+
+.jiggly-overview-section-lead {
+	margin: 0 0 18px;
+	font-size: 14.5px;
+	line-height: 1.6;
+	color: #cbd5e1;
+	max-inline-size: 76ch;
+}
+
+.jiggly-overview-subhead {
+	font-size: 16px;
+	margin: 18px 0 12px;
+	color: #22d3ee;
+}
+
+/*
+ * Kit 1.8.0: the logo palette, defined once. Bean bullets (Why we built this, plugin card features) and the
+ * Overview plugin icon badges all read these, in this order: blue, yellow, green, magenta, orange, cyan, violet.
+ */
+.jiggly-wrap {
+	--jiggly-bean-1: #3b82f6;
+	--jiggly-bean-2: #facc15;
+	--jiggly-bean-3: #84cc16;
+	--jiggly-bean-4: #e535c8;
+	--jiggly-bean-5: #ff7a1a;
+	--jiggly-bean-6: #22d3ee;
+	--jiggly-bean-7: #8b5cf6;
+	--jiggly-bean-ink: #0f1220;
+}
+
+/* Overview tile grid shared by "Why we built this" and "What you can expect" (4 / 2 / 1 columns). */
+.jiggly-overview-grid,
+.jiggly-overview-tiles {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 14px;
+}
+
+.jiggly-overview-problems {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.jiggly-overview-problem {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 10px;
+	margin: 0;
+	padding: 16px;
+	border-radius: 16px;
+	background: rgba(26, 31, 51, 0.85);
+	border: 1px solid rgba(255, 255, 255, 0.12);
+	box-shadow: 0 4px 18px rgba(0, 0, 0, 0.22);
+	min-inline-size: 0;
+}
+
+.jiggly-bean-bullet {
+	flex: 0 0 auto;
+	inline-size: 18px;
+	block-size: 11px;
+	margin-top: 5px;
+	border-radius: 999px;
+	background: var(--jiggly-bean-1, #3b82f6);
+	box-shadow: inset 0 2px 2px rgba(255, 255, 255, 0.55);
+}
+
+.jiggly-overview-problem .jiggly-bean-bullet {
+	margin-top: 0;
+}
+
+li:nth-child(7n+2) > .jiggly-bean-bullet { background: var(--jiggly-bean-2, #facc15); }
+li:nth-child(7n+3) > .jiggly-bean-bullet { background: var(--jiggly-bean-3, #84cc16); }
+li:nth-child(7n+4) > .jiggly-bean-bullet { background: var(--jiggly-bean-4, #e535c8); }
+li:nth-child(7n+5) > .jiggly-bean-bullet { background: var(--jiggly-bean-5, #ff7a1a); }
+li:nth-child(7n+6) > .jiggly-bean-bullet { background: var(--jiggly-bean-6, #22d3ee); }
+li:nth-child(7n) > .jiggly-bean-bullet { background: var(--jiggly-bean-7, #8b5cf6); }
+
+.jiggly-overview-problem-text {
+	font-size: 13.5px;
+	line-height: 1.5;
+	color: #cbd5e1;
+}
+
+.jiggly-overview-problem-text strong {
+	display: block;
+	margin-bottom: 6px;
+	font-size: 15px;
+	line-height: 1.35;
+	color: #f8fafc;
+}
+
+/* What you can expect grid: layout comes from .jiggly-overview-grid above. */
+
+.jiggly-overview-tile {
+	padding: 16px;
+	border-radius: 16px;
+	background: rgba(26, 31, 51, 0.85);
+	border: 1px solid rgba(255, 255, 255, 0.12);
+	box-shadow: 0 4px 18px rgba(0, 0, 0, 0.22);
+}
+
+.jiggly-tile-icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	inline-size: 38px;
+	block-size: 38px;
+	border-radius: 10px;
+	margin-bottom: 10px;
+	background: rgba(255, 122, 26, 0.18);
+	color: #ff7a1a;
+	border: 1px solid rgba(255, 122, 26, 0.4);
+}
+
+.jiggly-overview-tile:nth-child(2) .jiggly-tile-icon { background: rgba(229, 53, 200, 0.18); color: #f472d0; border-color: rgba(229, 53, 200, 0.45); }
+.jiggly-overview-tile:nth-child(3) .jiggly-tile-icon { background: rgba(34, 211, 238, 0.16); color: #22d3ee; border-color: rgba(34, 211, 238, 0.45); }
+.jiggly-overview-tile:nth-child(4) .jiggly-tile-icon { background: rgba(132, 204, 22, 0.16); color: #a3e635; border-color: rgba(132, 204, 22, 0.45); }
+.jiggly-overview-tile:nth-child(5) .jiggly-tile-icon { background: rgba(139, 92, 246, 0.2); color: #c4b5fd; border-color: rgba(139, 92, 246, 0.45); }
+.jiggly-overview-tile:nth-child(6) .jiggly-tile-icon { background: rgba(250, 204, 21, 0.16); color: #facc15; border-color: rgba(250, 204, 21, 0.45); }
+.jiggly-overview-tile:nth-child(7) .jiggly-tile-icon { background: rgba(34, 211, 238, 0.16); color: #22d3ee; border-color: rgba(34, 211, 238, 0.45); }
+.jiggly-overview-tile:nth-child(8) .jiggly-tile-icon { background: rgba(229, 53, 200, 0.18); color: #f472d0; border-color: rgba(229, 53, 200, 0.45); }
+
+.jiggly-overview-tile h3 {
+	font-size: 15px;
+	margin-bottom: 6px;
+}
+
+.jiggly-overview-tile p {
+	margin: 0;
+	font-size: 13.5px;
+	line-height: 1.5;
+	color: #cbd5e1;
+}
+
+/* Your Jiggly plugins cards */
+.jiggly-overview-plugin-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+	gap: 16px;
+}
+
+.jiggly-overview-plugin-card {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	padding: 20px;
+	border-radius: 16px;
+	background: rgba(26, 31, 51, 0.92);
+	border: 1px solid rgba(34, 211, 238, 0.28);
+	box-shadow: 0 0 24px rgba(34, 211, 238, 0.08);
+}
+
+.jiggly-plugin-card-head {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+}
+
+.jiggly-plugin-icon {
+	flex: 0 0 auto;
+	inline-size: 48px;
+	block-size: 48px;
+	border-radius: 12px;
+	object-fit: contain;
+	background: rgba(15, 18, 32, 0.7);
+	padding: 6px;
+	border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.jiggly-plugin-icon-dash {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 28px;
+	color: #22d3ee;
+}
+
+/* Kit 1.8.0: coloured icon badge on the Overview plugin cards. Dark ink on every palette colour (>= 4:1). */
+.jiggly-plugin-badge {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	box-sizing: border-box;
+	padding: 0;
+	border: 1px solid rgba(255, 255, 255, 0.18);
+	border-radius: 14px;
+	color: var(--jiggly-bean-ink, #0f1220);
+	background: var(--jiggly-bean-1, #3b82f6);
+}
+
+.jiggly-plugin-badge .dashicons {
+	inline-size: 28px;
+	block-size: 28px;
+	font-size: 28px;
+	color: var(--jiggly-bean-ink, #0f1220);
+}
+
+.jiggly-plugin-badge img {
+	display: block;
+	inline-size: 30px;
+	block-size: 30px;
+}
+
+.jiggly-badge-c1 { background: var(--jiggly-bean-1, #3b82f6); }
+.jiggly-badge-c2 { background: var(--jiggly-bean-2, #facc15); }
+.jiggly-badge-c3 { background: var(--jiggly-bean-3, #84cc16); }
+.jiggly-badge-c4 { background: var(--jiggly-bean-4, #e535c8); }
+.jiggly-badge-c5 { background: var(--jiggly-bean-5, #ff7a1a); }
+.jiggly-badge-c6 { background: var(--jiggly-bean-6, #22d3ee); }
+.jiggly-badge-c7 { background: var(--jiggly-bean-7, #8b5cf6); }
+
+.jiggly-plugin-card-meta {
+	min-inline-size: 0;
+}
+
+.jiggly-plugin-card-title-row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+}
+
+.jiggly-plugin-card-title-row h3 {
+	font-size: 17px;
+	margin: 0;
+}
+
+.jiggly-overview-page .jiggly-pill,
+.jiggly-plugin-overview .jiggly-pill {
+	display: inline-flex;
+	align-items: center;
+	padding: 2px 8px;
+	border-radius: 999px;
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+}
+
+.jiggly-pill-pro {
+	background: rgba(132, 204, 22, 0.18);
+	color: #a3e635;
+	border: 1px solid rgba(132, 204, 22, 0.45);
+}
+
+/* Quiet Pro chip on the Overview card. Pro appears inline only, with no banners. */
+.jiggly-overview-page a.jiggly-pill-pro-offer,
+.jiggly-plugin-overview a.jiggly-pill-pro-offer {
+	background: transparent;
+	color: #cbd5e1;
+	border: 1px solid rgba(203, 213, 225, 0.45);
+	text-decoration: none;
+}
+
+.jiggly-overview-page a.jiggly-pill-pro-offer:hover,
+.jiggly-plugin-overview a.jiggly-pill-pro-offer:hover {
+	color: #f8fafc;
+	border-color: rgba(248, 250, 252, 0.8);
+}
+
+.jiggly-overview-page a.jiggly-pill-pro-offer:focus-visible,
+.jiggly-plugin-overview a.jiggly-pill-pro-offer:focus-visible {
+	outline: 2px solid #a3e635;
+	outline-offset: 2px;
+}
+
+.jiggly-plugin-version {
+	margin: 4px 0 0;
+	font-size: 12.5px;
+	color: #cbd5e1;
+}
+
+.jiggly-plugin-tagline {
+	margin: 0;
+	font-size: 14px;
+	line-height: 1.5;
+	color: #e2e8f0;
+}
+
+.jiggly-plugin-features {
+	margin: 0;
+	padding-inline-start: 18px;
+	font-size: 13.5px;
+	line-height: 1.5;
+	color: #cbd5e1;
+}
+
+/* Kit 1.8.0: jelly-bean bullets instead of the browser bullet on the Overview plugin cards. */
+.jiggly-overview-plugin-card .jiggly-bean-list {
+	list-style: none;
+	padding-inline-start: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.jiggly-overview-plugin-card .jiggly-bean-list li {
+	display: flex;
+	align-items: flex-start;
+	gap: 8px;
+	margin: 0;
+}
+
+.jiggly-overview-plugin-card .jiggly-bean-list .jiggly-bean-bullet {
+	inline-size: 14px;
+	block-size: 9px;
+	margin-top: 6px;
+}
+
+.jiggly-plugin-card-actions {
+	margin-top: auto;
+	padding-top: 4px;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+
+@media (max-width: 960px) {
+	.jiggly-overview-hero {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.jiggly-overview-grid,
+	.jiggly-overview-tiles {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 600px) {
+	.jiggly-overview-page {
+		margin: 12px 10px 24px 0;
+		padding: 16px;
+	}
+
+	.jiggly-overview-hero {
+		padding: 16px;
+	}
+
+	.jiggly-overview-grid,
+	.jiggly-overview-tiles {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.jiggly-video-play-btn,
+	.jiggly-overview-page .jiggly-btn {
+		transition: none;
+	}
+
+	.jiggly-video-stage .jiggly-video-play:hover .jiggly-video-play-btn,
+	.jiggly-video-stage .jiggly-video-play:focus-visible .jiggly-video-play-btn {
+		transform: translate(-50%, -50%);
+	}
+}
+
+@media (forced-colors: active) {
+	.jiggly-overview-page,
+	.jiggly-overview-hero,
+	.jiggly-overview-tile,
+	.jiggly-overview-problem,
+	.jiggly-plugin-badge,
+	.jiggly-overview-plugin-card,
+	.jiggly-video-stage {
+		border: 1px solid CanvasText;
+	}
+}
+
+/* Per-plugin "Plugin overview" tab inside .jiggly-body */
+.jiggly-plugin-overview {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+}
+
+.jiggly-plugin-overview-card {
+	color: #f8fafc;
+}
+
+.jiggly-plugin-overview-card .jiggly-plugin-card-title-row h2 {
+	font-size: 18px;
+	margin: 0;
+	color: #f8fafc;
+}
+
+.jiggly-plugin-overview-start h2 {
+	margin: 0 0 12px;
+	font-size: 16px;
+}
+
+.jiggly-plugin-overview-links {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+
+/* Quick setup wizard inside .jiggly-body */
+.jiggly-setup {
+	display: flex;
+	flex-direction: column;
+	gap: var(--jiggly-space-sm);
+}
+
+.jiggly-setup-step {
+	padding: var(--jiggly-space-md);
+	border: 1px solid var(--jiggly-border);
+	border-radius: var(--jiggly-radius);
+	background: var(--jiggly-surface);
+	margin-bottom: var(--jiggly-space-sm);
+}
+
+.jiggly-setup.is-js .jiggly-setup-step {
+	margin-bottom: 0;
+}
+
+.jiggly-setup-step[hidden],
+.jiggly-setup .jiggly-setup-prev[hidden],
+.jiggly-setup .jiggly-setup-next[hidden] {
+	display: none !important;
+}
+
+/* Kit 1.13.4: the runner Cancel button is hidden until a run starts; WP's .button display rule would otherwise show it. */
+.jiggly-action-cancel[hidden] {
+	display: none !important;
+}
+
+.jiggly-setup-step-title {
+	margin: 0 0 var(--jiggly-space-xs);
+	font-size: 18px;
+	line-height: 1.35;
+	color: var(--jiggly-text);
+}
+
+.jiggly-setup-step-title:focus {
+	outline: 2px solid var(--jiggly-accent);
+	outline-offset: 2px;
+	border-radius: 4px;
+}
+
+.jiggly-setup-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--jiggly-space-sm);
+	margin-top: var(--jiggly-space-md);
+	padding-top: var(--jiggly-space-sm);
+	border-top: 1px solid var(--jiggly-surface-alt);
+}
+
+.jiggly-setup-nav-btns {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--jiggly-space-xs);
+}
+
+.jiggly-setup-skip {
+	color: var(--jiggly-muted);
+	text-decoration: underline;
+	font-size: 13px;
+}
+
+.jiggly-setup-skip:hover,
+.jiggly-setup-skip:focus-visible {
+	color: var(--jiggly-accent);
+}
+
+.jiggly-setup-skip:focus-visible,
+.jiggly-setup-actions .button:focus-visible {
+	outline: 2px solid var(--jiggly-accent);
+	outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+	.jiggly-setup-step {
+		padding: var(--jiggly-space-sm);
+	}
+
+	.jiggly-setup-actions {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+}
+
+@media (forced-colors: active) {
+	.jiggly-setup-step {
+		border: 1px solid CanvasText;
+	}
+}
+
+/* Kit 1.7.0: Connect an AI assistant panel on the Jiggly overview (dark page). */
+.jiggly-connect {
+	padding: 18px;
+	border-radius: 16px;
+	background: rgba(26, 31, 51, 0.85);
+	border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.jiggly-connect-steps {
+	margin: 0;
+	padding-inline-start: 20px;
+	color: #e2e8f0;
+	line-height: 1.6;
+}
+
+.jiggly-connect-steps > li {
+	margin-block-end: 14px;
+}
+
+.jiggly-connect a {
+	color: #67e8f9;
+}
+
+.jiggly-connect-note {
+	margin: 0 0 14px;
+	padding: 10px 14px;
+	border-radius: 10px;
+	border: 1px solid rgba(255, 255, 255, 0.18);
+	color: #e2e8f0;
+}
+
+.jiggly-connect-copy {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: flex-start;
+	margin-block-start: 8px;
+}
+
+.jiggly-connect-copy input,
+.jiggly-connect-copy textarea {
+	flex: 1 1 320px;
+	min-inline-size: 0;
+	max-inline-size: 100%;
+}
+
+.jiggly-connect-code {
+	margin: 6px 0;
+	padding: 10px 12px;
+	overflow-x: auto;
+	border-radius: 8px;
+	background: rgba(15, 18, 32, 0.9);
+	color: #e2e8f0;
+	white-space: pre-wrap;
+	word-break: break-word;
+}
+
+.jiggly-connect-clients {
+	margin: 8px 0 0;
+	padding-inline-start: 18px;
+	list-style: disc;
+}
+
+.jiggly-connect .button:focus-visible,
+.jiggly-connect a:focus-visible {
+	outline: 2px solid #67e8f9;
+	outline-offset: 2px;
+}
+
+/* Kit 1.10.0: opt-in four-corner position picker. */
+.jiggly-corners {
+	position: relative;
+	display: grid;
+	min-block-size: 220px;
+	padding: 42px 12px 12px;
+	border: 1px solid var(--jiggly-border);
+	border-radius: var(--jiggly-radius);
+	background: var(--jiggly-surface);
+}
+
+.jiggly-corners-browser {
+	position: absolute;
+	inset: 0;
+	pointer-events: none;
+}
+
+.jiggly-corners-titlebar {
+	display: flex;
+	gap: 5px;
+	align-items: center;
+	block-size: 28px;
+	padding-inline: 10px;
+	border-block-end: 1px solid var(--jiggly-border);
+	background: var(--jiggly-surface-alt);
+}
+
+.jiggly-corners-titlebar i {
+	inline-size: 7px;
+	block-size: 7px;
+	border-radius: 50%;
+	background: var(--jiggly-muted);
+}
+
+.jiggly-corners-lines {
+	position: absolute;
+	inset: 55px 28% auto;
+	display: grid;
+	gap: 8px;
+}
+
+.jiggly-corners-lines i {
+	display: block;
+	block-size: 5px;
+	border-radius: 5px;
+	background: var(--jiggly-border);
+}
+
+.jiggly-corners .jiggly-choice-grid,
+.jiggly-corners-advanced {
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	grid-template-rows: repeat(2, minmax(70px, 1fr));
+	gap: 38px 30%;
+}
+
+.jiggly-corners .jiggly-choice-tile,
+.jiggly-corner-tile {
+	position: relative;
+	z-index: 1;
+	min-block-size: 54px;
+	border: 2px solid var(--jiggly-border-strong, var(--jiggly-muted));
+	background: var(--jiggly-surface);
+}
+
+.jiggly-corner-tile {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 8px;
+	border-radius: 8px;
+	cursor: pointer;
+}
+
+.jiggly-corner-tile:has(input:checked),
+.jiggly-corners .jiggly-choice-tile:has(input:checked) {
+	border-color: var(--jiggly-accent);
+	box-shadow: 0 0 0 2px var(--jiggly-accent-soft, rgba(34, 113, 177, 0.2));
+}
+
+.jiggly-corner-tile input {
+	position: absolute;
+	opacity: 0;
+}
+
+.jiggly-corner-tile:has(input:focus-visible) {
+	outline: 2px solid var(--jiggly-accent);
+	outline-offset: 2px;
+}

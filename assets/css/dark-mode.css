@@ -1,0 +1,46 @@
+/* The device preference applies only when Jiggly Dark Mode is not on the page. */
+@media (prefers-color-scheme: dark) {
+	:where(html:not([data-jiggly-dark-mode])) .jiggly-toc--auto-dark:not(.jiggly-toc--minimal, .jiggly-toc--dark, .jiggly-toc--transparent) {
+		--jiggly-toc-text: #f1f5f9;
+		--jiggly-toc-link: #93c5fd;
+	}
+
+	:where(html:not([data-jiggly-dark-mode])) .jiggly-toc--auto-dark.jiggly-toc--card {
+		--jiggly-toc-bg: #1b1f26;
+		--jiggly-toc-border: #323946;
+	}
+
+	:where(html:not([data-jiggly-dark-mode])) .jiggly-toc--auto-dark.jiggly-toc--boxed {
+		--jiggly-toc-bg: #14171c;
+	}
+}
+
+/*
+ * With Jiggly Dark Mode on the page, colors follow the page brightness, never the look on screen.
+ * On a light page the variables below are set only by the Colors engine; otherwise the preset colors apply.
+ */
+:where(html[data-jiggly-dark-mode-page="light"]) .jiggly-toc--auto-dark.jiggly-toc--card {
+	--jiggly-toc-bg: var(--jiggly-dark-mode-surface, #f6f7f9);
+	--jiggly-toc-text: var(--jiggly-dark-mode-text, #1c2026);
+	--jiggly-toc-link: var(--jiggly-dark-mode-link, #1d4ed8);
+}
+
+:where(html[data-jiggly-dark-mode-page="light"]) .jiggly-toc--auto-dark.jiggly-toc--boxed {
+	--jiggly-toc-bg: var(--jiggly-dark-mode-surface, #fff);
+	--jiggly-toc-text: var(--jiggly-dark-mode-text, #1c2026);
+	--jiggly-toc-link: var(--jiggly-dark-mode-link, #1d4ed8);
+}
+
+:where(html[data-jiggly-dark-mode-page="dark"]) .jiggly-toc--auto-dark:not(.jiggly-toc--dark, .jiggly-toc--transparent) {
+	--jiggly-toc-text: var(--jiggly-ui-text, #e6e6e6);
+	--jiggly-toc-link: var(--jiggly-ui-link, #8ab4f8);
+}
+
+:where(html[data-jiggly-dark-mode-page="dark"]) .jiggly-toc--auto-dark.jiggly-toc--card {
+	--jiggly-toc-bg: var(--jiggly-ui-surface, #232323);
+	--jiggly-toc-border: var(--jiggly-ui-border, #4b4b4b);
+}
+
+:where(html[data-jiggly-dark-mode-page="dark"]) .jiggly-toc--auto-dark.jiggly-toc--boxed {
+	--jiggly-toc-bg: var(--jiggly-ui-bg, #121212);
+}

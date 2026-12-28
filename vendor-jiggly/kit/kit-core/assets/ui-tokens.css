@@ -1,0 +1,15 @@
+/* Shared Jiggly color tokens. Plugin colors follow the brightness of the page, never the look the visitor sees. */
+:root{
+--jiggly-ui-bg:var(--jiggly-dark-mode-bg,#ffffff);
+--jiggly-ui-surface:var(--jiggly-dark-mode-surface,#f6f7f9);
+--jiggly-ui-text:var(--jiggly-dark-mode-text,#1f2937);
+--jiggly-ui-link:var(--jiggly-dark-mode-link,#005ea8);
+--jiggly-ui-muted:color-mix(in srgb,var(--jiggly-ui-text) 72%,var(--jiggly-ui-bg));
+--jiggly-ui-border:color-mix(in srgb,var(--jiggly-ui-text) 18%,var(--jiggly-ui-bg));
+}
+html[data-jiggly-dark-mode-page="dark"]{
+--jiggly-ui-bg:var(--jiggly-dark-mode-bg,#121212);
+--jiggly-ui-surface:var(--jiggly-dark-mode-surface,#232323);
+--jiggly-ui-text:var(--jiggly-dark-mode-text,#e6e6e6);
+--jiggly-ui-link:var(--jiggly-dark-mode-link,#8ab4f8);
+}

@@ -1,0 +1,45 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "jiggly-toc/table-of-contents",
+	"title": "Table of Contents",
+	"category": "widgets",
+	"icon": "list-view",
+	"description": "A table of contents built from the headings of this post.",
+	"keywords": [ "toc", "table of contents", "contents", "headings", "index" ],
+	"textdomain": "jiggly-table-of-contents",
+	"attributes": {
+		"title": { "type": "string", "default": "" },
+		"levels": { "type": "string", "default": "" },
+		"preset": { "type": "string", "default": "" },
+		"autoDark": { "type": "boolean" },
+		"sticky": { "type": "boolean" },
+		"scrollSpy": { "type": "boolean" },
+		"numbering": { "type": "boolean" },
+		"open": { "type": "string", "default": "" },
+		"tocWidth": { "type": "string", "default": "" },
+		"tocAlign": { "type": "string", "default": "" },
+		"fontSize": { "type": "string", "default": "" },
+		"listFlat": { "type": "boolean" },
+		"hiddenHeadings": { "type": "array", "default": [] },
+		"renamedHeadings": { "type": "object", "default": {} }
+		,"customAnchors": { "type": "object", "default": {} }
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"color": {
+			"text": true,
+			"background": true,
+			"link": true,
+			"gradients": true
+		},
+		"__experimentalBorder": { "color": true, "radius": true, "width": true },
+		"spacing": {
+			"margin": true,
+			"padding": true
+		}
+	},
+	"editorScript": "jiggly-toc-block-editor",
+	"editorStyle": "jiggly-toc-frontend"
+}

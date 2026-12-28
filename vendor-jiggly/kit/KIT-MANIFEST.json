@@ -1,0 +1,101 @@
+{
+  "kit_version": "1.13.30",
+  "role": "free",
+  "text_domain": "jiggly-table-of-contents",
+  "git": "1506e40",
+  "synced_at": "2026-12-28T08:45:49.180925+00:00",
+  "files": [
+    {
+      "path": "KIT_VERSION",
+      "sha256": "13e337edd6c241cac89ec2b62043586664d9a675319891718b7f064c41b2b72c"
+    },
+    {
+      "path": "kit-core/assets/img/index.php",
+      "sha256": "572101b2380a2c55cbea0ed570479779c2fd689b806e0ba1b785cdcd1d2d8d42"
+    },
+    {
+      "path": "kit-core/assets/img/jiggly-logo-256.png",
+      "sha256": "d88cd181745a1742a4d4a695a95cce573735711981dc18e6e18beffec0cb3c73"
+    },
+    {
+      "path": "kit-core/assets/img/jiggly-menu.svg",
+      "sha256": "3bffbd129416f022517a5044d42ddef518d1143990c6dc7e0bb682dc5468cd5c"
+    },
+    {
+      "path": "kit-core/assets/index.php",
+      "sha256": "572101b2380a2c55cbea0ed570479779c2fd689b806e0ba1b785cdcd1d2d8d42"
+    },
+    {
+      "path": "kit-core/assets/kit-admin.css",
+      "sha256": "a5dfe41648f2cc0fc0007a27c116d8e87ce7762bbf40daa171a90b59150c30f5"
+    },
+    {
+      "path": "kit-core/assets/kit-admin.js",
+      "sha256": "f30f90080e651fcb85181033cc6b298e422e44e59568d782ce542c117c14aa0f"
+    },
+    {
+      "path": "kit-core/assets/kit-info.js",
+      "sha256": "36c334060131aaa763ee92e2709dc2b470fd7b95681bdf79f1d829aab86e147b"
+    },
+    {
+      "path": "kit-core/assets/kit-youtube.css",
+      "sha256": "765ba9b44d55e6041264810eaaba5f37881b48174dc603db365fcab3e7f745b7"
+    },
+    {
+      "path": "kit-core/assets/kit-youtube.js",
+      "sha256": "0d7e752d32192d040d93ab0b03d4390bc96cfaa38a008e7420550b7e7e629642"
+    },
+    {
+      "path": "kit-core/assets/ui-tokens.css",
+      "sha256": "6f5b34b0d91c0f7c4923f9d4e7707183dea4f5f97b885a6bd0d5274c377fbb1f"
+    },
+    {
+      "path": "kit-core/class-abilities.php",
+      "sha256": "c8515ba61758ce0680fc0430e0c4eb7fcbe315a083e01c2e3da760e85ee7424a"
+    },
+    {
+      "path": "kit-core/class-cache.php",
+      "sha256": "f1c9c009cb26859833e0e1284f050b6393eac9ead8de1c0ef2fde278eba15c21"
+    },
+    {
+      "path": "kit-core/class-cli.php",
+      "sha256": "f85c603074487133730cf7676b55bf6592af091c931c34edc1fdbe89410d0178"
+    },
+    {
+      "path": "kit-core/class-fields.php",
+      "sha256": "bebd9b608d81813a58e239761f5a31af9bc07662accb46c39a39fc87617efafb"
+    },
+    {
+      "path": "kit-core/class-kit.php",
+      "sha256": "baaaf9fba0531551cfb311c55623acf56b9843a9a442ae7645d539be69d3216f"
+    },
+    {
+      "path": "kit-core/class-notices.php",
+      "sha256": "ea2b581a8c7221bfd56d3be0093dc46df43a9a37c42cd5597f98ea2f275cbdef"
+    },
+    {
+      "path": "kit-core/class-ui.php",
+      "sha256": "9fd794e41b1a1aabaa7243ed61aeb6958bf35de3a23bb1213300b2ce83166d58"
+    },
+    {
+      "path": "kit-core/class-uninstall.php",
+      "sha256": "3ca8f240b01620f50dd316d9c288e2fbcece7742521ff52a1c2ea5cabdb169ad"
+    },
+    {
+      "path": "kit-core/class-youtube.php",
+      "sha256": "2473448a2a48b0da0f3c6f803e440d0848c48437e06ba0a00a115ad482414362"
+    },
+    {
+      "path": "kit-core/index.php",
+      "sha256": "572101b2380a2c55cbea0ed570479779c2fd689b806e0ba1b785cdcd1d2d8d42"
+    },
+    {
+      "path": "kit-core/load.php",
+      "sha256": "d85bfaec0613d62a64cc471caa78c1ab2d1a63de5e45db04c9ce1fe8146e010b"
+    },
+    {
+      "path": "register.php",
+      "sha256": "2f3665540af1099c7cea7f2dafca98f9503430be73b671e4234bbb5939831854"
+    }
+  ]
+}

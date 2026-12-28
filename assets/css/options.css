@@ -1,0 +1,73 @@
+/* Rules for settings that are off by default. Added after the main styles only when one of them is set. */
+
+/* A title in a heading tag keeps the look of the plain one. The size rules below still win. */
+.jiggly-toc .jiggly-toc__summary > :where(h2, h3, h4, h5, h6).jiggly-toc__title {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	background: none;
+	box-shadow: none;
+	color: inherit;
+	font-family: inherit;
+	font-size: inherit;
+	font-style: inherit;
+	font-variant: inherit;
+	font-weight: inherit;
+	font-stretch: inherit;
+	line-height: inherit;
+	letter-spacing: inherit;
+	word-spacing: inherit;
+	text-align: inherit;
+	text-decoration: inherit;
+	text-shadow: inherit;
+	text-transform: inherit;
+}
+
+/* Other digits, on numbered lists only. "Top level only" still hides the nested numbers. */
+.jiggly-toc.jiggly-toc--numbered.jiggly-toc--digits-arabic-indic .jiggly-toc__list { list-style-type: arabic-indic; }
+.jiggly-toc.jiggly-toc--numbered.jiggly-toc--digits-persian .jiggly-toc__list { list-style-type: persian; }
+.jiggly-toc.jiggly-toc--numbered.jiggly-toc--digits-devanagari .jiggly-toc__list { list-style-type: devanagari; }
+.jiggly-toc.jiggly-toc--numbered.jiggly-toc--digits-thai .jiggly-toc__list { list-style-type: thai; }
+.jiggly-toc.jiggly-toc--numbered.jiggly-toc--digits-simp-chinese-informal .jiggly-toc__list { list-style-type: simp-chinese-informal; }
+.jiggly-toc.jiggly-toc--numbered.jiggly-toc--digits-simp-chinese-formal .jiggly-toc__list { list-style-type: simp-chinese-formal; }
+.jiggly-toc.jiggly-toc--numbered.jiggly-toc--numbering-top-only .jiggly-toc__list .jiggly-toc__list { list-style-type: none; }
+.jiggly-toc.jiggly-toc--numbered.jiggly-toc--digits-bengali .jiggly-toc__list { list-style-type: bengali; }
+.jiggly-toc.jiggly-toc--numbered.jiggly-toc--digits-hebrew .jiggly-toc__list { list-style-type: hebrew; }
+
+.jiggly-toc.jiggly-toc--bullet-disc .jiggly-toc__list { list-style-type: disc; }
+.jiggly-toc.jiggly-toc--bullet-circle .jiggly-toc__list { list-style-type: circle; }
+.jiggly-toc.jiggly-toc--bullet-square .jiggly-toc__list { list-style-type: square; }
+.jiggly-toc.jiggly-toc--bullet-hyphen .jiggly-toc__list { list-style-type: "- "; }
+.jiggly-toc.jiggly-toc--bullet-disclosure-open .jiggly-toc__list { list-style-type: disclosure-open; }
+.jiggly-toc.jiggly-toc--bullet-disclosure-closed .jiggly-toc__list { list-style-type: disclosure-closed; }
+.jiggly-toc.jiggly-toc--bullet-none .jiggly-toc__list { list-style-type: none; }
+
+.jiggly-toc.jiggly-toc--suffix-paren .jiggly-toc__item::marker { content: counter(list-item) ") "; }
+.jiggly-toc.jiggly-toc--suffix-paren.jiggly-toc--numbering-per-level .jiggly-toc__list .jiggly-toc__list > .jiggly-toc__item::marker { content: counter(list-item, upper-alpha) ") "; }
+.jiggly-toc.jiggly-toc--suffix-paren.jiggly-toc--numbering-per-level .jiggly-toc__list .jiggly-toc__list .jiggly-toc__list > .jiggly-toc__item::marker { content: counter(list-item, lower-roman) ") "; }
+.jiggly-toc.jiggly-toc--suffix-paren.jiggly-toc--numbering-per-level .jiggly-toc__list .jiggly-toc__list .jiggly-toc__list .jiggly-toc__list > .jiggly-toc__item::marker { content: counter(list-item) ") "; }
+.jiggly-toc.jiggly-toc--suffix-paren.jiggly-toc--numbering-top-only .jiggly-toc__list .jiggly-toc__list > .jiggly-toc__item::marker { content: ""; }
+.jiggly-toc.jiggly-toc--suffix-paren.jiggly-toc--digits-arabic-indic .jiggly-toc__item::marker { content: counter(list-item, arabic-indic) ") "; }
+.jiggly-toc.jiggly-toc--suffix-paren.jiggly-toc--digits-persian .jiggly-toc__item::marker { content: counter(list-item, persian) ") "; }
+.jiggly-toc.jiggly-toc--suffix-paren.jiggly-toc--digits-devanagari .jiggly-toc__item::marker { content: counter(list-item, devanagari) ") "; }
+.jiggly-toc.jiggly-toc--suffix-paren.jiggly-toc--digits-thai .jiggly-toc__item::marker { content: counter(list-item, thai) ") "; }
+.jiggly-toc.jiggly-toc--suffix-paren.jiggly-toc--digits-bengali .jiggly-toc__item::marker { content: counter(list-item, bengali) ") "; }
+.jiggly-toc.jiggly-toc--suffix-paren.jiggly-toc--digits-hebrew .jiggly-toc__item::marker { content: counter(list-item, hebrew) ") "; }
+.jiggly-toc.jiggly-toc--suffix-paren.jiggly-toc--digits-simp-chinese-informal .jiggly-toc__item::marker { content: counter(list-item, simp-chinese-informal) ") "; }
+.jiggly-toc.jiggly-toc--suffix-paren.jiggly-toc--digits-simp-chinese-formal .jiggly-toc__item::marker { content: counter(list-item, simp-chinese-formal) ") "; }
+
+.jiggly-toc div.jiggly-toc__summary { cursor: auto; }
+.jiggly-toc.jiggly-toc--boxed div.jiggly-toc__summary { margin-block-end: 0.75em; }
+
+.jiggly-toc.jiggly-toc--has-title-size .jiggly-toc__title { font-size: var(--jiggly-toc-title-size); }
+.jiggly-toc.jiggly-toc--has-title-weight .jiggly-toc__title { font-weight: var(--jiggly-toc-title-weight); }
+.jiggly-toc.jiggly-toc--has-item-size .jiggly-toc__item { font-size: var(--jiggly-toc-item-size); }
+.jiggly-toc.jiggly-toc--has-item-weight .jiggly-toc__link { font-weight: var(--jiggly-toc-item-weight); }
+.jiggly-toc.jiggly-toc--has-item-weight .jiggly-toc__link--active { font-weight: 700; }
+
+@media screen {
+	.jiggly-toc.jiggly-toc--has-title-color .jiggly-toc__title { color: var(--jiggly-toc-title-color); }
+	.jiggly-toc.jiggly-toc--has-visited-color .jiggly-toc__link:visited { color: var(--jiggly-toc-visited-color); }
+	.jiggly-toc.jiggly-toc--has-hover-color .jiggly-toc__link:hover,
+	.jiggly-toc.jiggly-toc--has-hover-color .jiggly-toc__link:focus-visible { color: var(--jiggly-toc-hover-color); }
+}

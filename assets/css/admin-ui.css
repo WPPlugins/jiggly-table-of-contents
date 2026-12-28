@@ -1,0 +1,150 @@
+/* Admin UI styles for the setup wizard, live preview panel, and Advanced settings search. */
+
+.jiggly-toc-wizard-wrap {
+	max-width: 920px;
+}
+
+.jiggly-toc-wizard-steps ol {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 16px;
+	list-style: none;
+	margin: 16px 0;
+	padding: 0;
+}
+
+.jiggly-toc-wizard-step {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 6px 12px;
+	border-radius: 999px;
+	background: #f0f0f1;
+	color: #3c434a;
+	font-weight: 500;
+}
+
+.jiggly-toc-wizard-step.is-active {
+	background: #2271b1;
+	color: #ffffff;
+}
+
+.jiggly-toc-wizard-step.is-done {
+	background: #edfaef;
+	color: #1d4ed8;
+}
+
+.jiggly-toc-wizard-card {
+	background: #ffffff;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	padding: 20px 24px;
+}
+
+.jiggly-toc-wizard-fieldset {
+	border: 0;
+	margin: 12px 0;
+	padding: 0;
+}
+
+.jiggly-toc-wizard-fieldset legend {
+	font-weight: 600;
+	margin-bottom: 8px;
+}
+
+.jiggly-toc-wizard-option {
+	display: flex;
+	align-items: flex-start;
+	gap: 8px;
+	padding: 8px 0;
+}
+
+.jiggly-toc-wizard-option input[type="radio"] {
+	margin-top: 3px;
+}
+
+.jiggly-toc-wizard-look-grid {
+	display: grid;
+	grid-template-columns: minmax(220px, 1fr) minmax(240px, 1fr);
+	gap: 24px;
+	align-items: start;
+}
+
+@media (max-width: 767px) {
+	.jiggly-toc-wizard-look-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+.jiggly-toc-wizard-actions {
+	margin-top: 20px;
+	padding-top: 16px;
+	border-top: 1px solid #dcdcde;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px;
+}
+
+.jiggly-toc-wizard-skip {
+	margin-left: auto;
+}
+
+.jiggly-toc-preview-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	margin-bottom: 12px;
+}
+
+.jiggly-toc-preview-header h3 {
+	margin: 0;
+}
+
+.jiggly-toc-preview-stage {
+	border: 1px dashed #c3c4c7;
+	border-radius: 4px;
+	padding: 12px;
+	background: #ffffff;
+	overflow: auto;
+}
+
+.jiggly-toc-preview-stage .jiggly-toc {
+	margin: 0;
+}
+
+.jiggly-toc-js .jiggly-toc-preview-nojs {
+	display: none;
+}
+
+.jiggly-toc-wizard-rerun-wrap {
+	margin: 12px 0 0;
+}
+
+.jiggly-toc-settings-search {
+	background: #ffffff;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	padding: 12px 16px;
+	margin-bottom: 16px;
+}
+
+.jiggly-toc-settings-search-row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 12px;
+}
+
+.jiggly-toc-settings-search-row label {
+	font-weight: 600;
+}
+
+.jiggly-toc-settings-search .jiggly-toc-search-empty {
+	margin: 8px 0 0;
+}
+
+.jiggly-toc-settings-search #jiggly-toc-search-status {
+	margin: 6px 0 0;
+}
